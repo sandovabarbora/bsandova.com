@@ -370,5 +370,33 @@
   "errors": [
    "HTTP Error 502: Bad Gateway"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "api": "https://api.bsandova.com",
+  "n": 30,
+  "correct": 25,
+  "by_kind": {
+   "number": {
+    "n": 18,
+    "ok": 14
+   },
+   "text": {
+    "n": 7,
+    "ok": 6
+   },
+   "quote": {
+    "n": 1,
+    "ok": 1
+   },
+   "decline": {
+    "n": 4,
+    "ok": 4
+   }
+  },
+  "protocol_violations": 2,
+  "cost_usd": 1.9455,
+  "median_ms": 3053,
+  "model": "claude-sonnet-5"
  }
 ]
