@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "truth": "meteofrance_wave analysis (lead 0) \u2014 a proxy, not a buoy",
  "spots": [
   "ericeira",
@@ -101,7 +101,8 @@
   "2026-12-12",
   "2026-12-13",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "surfable_rule": {
   "swell_max_m": [
@@ -124,16 +125,16 @@
  },
  "climatology": {
   "ericeira": {
-   "days": 185,
+   "days": 186,
    "from": "2026-06-14",
-   "to": "2026-12-15",
-   "surfable_share": 0.232,
+   "to": "2026-12-16",
+   "surfable_share": 0.231,
    "surfable_share_by_rule": {
-    "period 7 s": 0.351,
+    "period 7 s": 0.349,
     "period 9 s": 0.151,
-    "wind 20": 0.222,
-    "wind 30": 0.243,
-    "height 0.8\u20133.0": 0.324
+    "wind 20": 0.22,
+    "wind 30": 0.242,
+    "height 0.8\u20133.0": 0.328
    },
    "weeks": [
     {
@@ -327,24 +328,24 @@
     },
     {
      "week": "2026-W51",
-     "n": 2,
+     "n": 3,
      "surfable": 1,
-     "swell_max_mean": 1.92,
-     "period_mean": 11.5
+     "swell_max_mean": 2.2,
+     "period_mean": 11.4
     }
    ]
   },
   "peniche": {
-   "days": 185,
+   "days": 186,
    "from": "2026-06-14",
-   "to": "2026-12-15",
-   "surfable_share": 0.243,
+   "to": "2026-12-16",
+   "surfable_share": 0.242,
    "surfable_share_by_rule": {
-    "period 7 s": 0.368,
-    "period 9 s": 0.13,
-    "wind 20": 0.227,
-    "wind 30": 0.249,
-    "height 0.8\u20133.0": 0.308
+    "period 7 s": 0.366,
+    "period 9 s": 0.129,
+    "wind 20": 0.226,
+    "wind 30": 0.247,
+    "height 0.8\u20133.0": 0.312
    },
    "weeks": [
     {
@@ -538,24 +539,24 @@
     },
     {
      "week": "2026-W51",
-     "n": 2,
+     "n": 3,
      "surfable": 1,
-     "swell_max_mean": 1.83,
-     "period_mean": 11.5
+     "swell_max_mean": 2.11,
+     "period_mean": 11.3
     }
    ]
   },
   "sagres": {
-   "days": 185,
+   "days": 186,
    "from": "2026-06-14",
-   "to": "2026-12-15",
-   "surfable_share": 0.259,
+   "to": "2026-12-16",
+   "surfable_share": 0.263,
    "surfable_share_by_rule": {
-    "period 7 s": 0.378,
-    "period 9 s": 0.189,
-    "wind 20": 0.249,
-    "wind 30": 0.27,
-    "height 0.8\u20133.0": 0.324
+    "period 7 s": 0.382,
+    "period 9 s": 0.194,
+    "wind 20": 0.253,
+    "wind 30": 0.274,
+    "height 0.8\u20133.0": 0.328
    },
    "weeks": [
     {
@@ -749,234 +750,195 @@
     },
     {
      "week": "2026-W51",
-     "n": 2,
-     "surfable": 1,
-     "swell_max_mean": 1.58,
-     "period_mean": 11.6
+     "n": 3,
+     "surfable": 2,
+     "swell_max_mean": 1.85,
+     "period_mean": 11.7
     }
    ]
   }
  },
  "latest": {
   "ericeira": {
-   "issued": "2026-12-16",
+   "issued": "2026-12-17",
    "days": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "lead": 0,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 2.66,
-       "swell_mean": 2.43,
-       "period_mean": 10.73,
-       "dir_mean": 299.0,
-       "wave_max": 2.72,
-       "wind_mean": 13.82,
-       "wind_dir": 259.0
-      },
-      "gwam": {
-       "swell_max": 2.74,
-       "swell_mean": 2.6,
-       "period_mean": 11.72,
-       "dir_mean": 292.0,
-       "wave_max": 2.84,
-       "wind_mean": 13.82,
-       "wind_dir": 259.0
-      },
-      "ewam": {
-       "swell_max": 2.58,
-       "swell_mean": 2.5,
-       "period_mean": 11.74,
-       "dir_mean": 289.0,
-       "wave_max": 2.7,
-       "wind_mean": 13.82,
-       "wind_dir": 259.0
-      }
-     },
-     "swell_max_mean": 2.66,
-     "swell_max_spread": 0.16,
-     "period_mean": 11.4,
-     "wind_mean": 13.82,
-     "wind_dir": 259.0,
-     "surfable_votes": 0
-    },
-    {
-     "date": "2026-12-17",
-     "lead": 1,
-     "models": {
-      "meteofrance_wave": {
-       "swell_max": 2.7,
-       "swell_mean": 2.63,
-       "period_mean": 9.21,
-       "dir_mean": 301.0,
-       "wave_max": 2.82,
-       "wind_mean": 11.6,
-       "wind_dir": 271.0
+       "swell_max": 2.72,
+       "swell_mean": 2.66,
+       "period_mean": 9.01,
+       "dir_mean": 300.0,
+       "wave_max": 2.76,
+       "wind_mean": 11.16,
+       "wind_dir": 267.0
       },
       "gwam": {
        "swell_max": 2.68,
-       "swell_mean": 2.59,
-       "period_mean": 11.2,
+       "swell_mean": 2.6,
+       "period_mean": 11.12,
        "dir_mean": 299.0,
        "wave_max": 2.76,
-       "wind_mean": 11.6,
-       "wind_dir": 271.0
+       "wind_mean": 11.16,
+       "wind_dir": 267.0
       },
       "ewam": {
        "swell_max": 2.54,
-       "swell_mean": 2.48,
-       "period_mean": 11.15,
-       "dir_mean": 296.0,
-       "wave_max": 2.66,
-       "wind_mean": 11.6,
-       "wind_dir": 271.0
+       "swell_mean": 2.5,
+       "period_mean": 11.05,
+       "dir_mean": 295.0,
+       "wave_max": 2.62,
+       "wind_mean": 11.16,
+       "wind_dir": 267.0
       }
      },
-     "swell_max_mean": 2.64,
-     "swell_max_spread": 0.16,
-     "period_mean": 10.5,
-     "wind_mean": 11.6,
-     "wind_dir": 271.0,
+     "swell_max_mean": 2.65,
+     "swell_max_spread": 0.18,
+     "period_mean": 10.4,
+     "wind_mean": 11.16,
+     "wind_dir": 267.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-18",
-     "lead": 2,
+     "lead": 1,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 3.98,
-       "swell_mean": 3.65,
-       "period_mean": 9.37,
-       "dir_mean": 304.0,
-       "wave_max": 3.98,
-       "wind_mean": 14.79,
-       "wind_dir": 260.0
+       "swell_max": 3.76,
+       "swell_mean": 3.21,
+       "period_mean": 9.34,
+       "dir_mean": 305.0,
+       "wave_max": 3.78,
+       "wind_mean": 13.64,
+       "wind_dir": 265.0
       },
       "gwam": {
-       "swell_max": 3.2,
-       "swell_mean": 3.06,
-       "period_mean": 10.69,
-       "dir_mean": 303.0,
-       "wave_max": 3.32,
-       "wind_mean": 14.79,
-       "wind_dir": 260.0
+       "swell_max": 3.14,
+       "swell_mean": 2.95,
+       "period_mean": 10.48,
+       "dir_mean": 301.0,
+       "wave_max": 3.2,
+       "wind_mean": 13.64,
+       "wind_dir": 265.0
       },
       "ewam": {
-       "swell_max": 3.12,
-       "swell_mean": 3.0,
-       "period_mean": 10.56,
-       "dir_mean": 299.0,
-       "wave_max": 3.16,
-       "wind_mean": 14.79,
-       "wind_dir": 260.0
+       "swell_max": 3.04,
+       "swell_mean": 2.87,
+       "period_mean": 10.4,
+       "dir_mean": 298.0,
+       "wave_max": 3.06,
+       "wind_mean": 13.64,
+       "wind_dir": 265.0
       }
      },
-     "swell_max_mean": 3.43,
-     "swell_max_spread": 0.86,
-     "period_mean": 10.2,
-     "wind_mean": 14.79,
-     "wind_dir": 260.0,
+     "swell_max_mean": 3.31,
+     "swell_max_spread": 0.72,
+     "period_mean": 10.1,
+     "wind_mean": 13.64,
+     "wind_dir": 265.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-19",
-     "lead": 3,
+     "lead": 2,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 6.1,
-       "swell_mean": 3.84,
-       "period_mean": 10.64,
-       "dir_mean": 317.0,
-       "wave_max": 7.36,
-       "wind_mean": 31.66,
-       "wind_dir": 279.0
+       "swell_max": 6.54,
+       "swell_mean": 3.98,
+       "period_mean": 10.96,
+       "dir_mean": 314.0,
+       "wave_max": 7.6,
+       "wind_mean": 31.03,
+       "wind_dir": 286.0
       },
       "gwam": {
-       "swell_max": 5.1,
-       "swell_mean": 3.32,
-       "period_mean": 12.59,
+       "swell_max": 5.0,
+       "swell_mean": 3.19,
+       "period_mean": 12.8,
        "dir_mean": 315.0,
-       "wave_max": 6.92,
-       "wind_mean": 31.66,
-       "wind_dir": 279.0
+       "wave_max": 7.04,
+       "wind_mean": 31.03,
+       "wind_dir": 286.0
       },
       "ewam": {
-       "swell_max": 3.68,
-       "swell_mean": 2.61,
-       "period_mean": 11.93,
-       "dir_mean": 306.0,
-       "wave_max": 5.94,
-       "wind_mean": 31.66,
-       "wind_dir": 279.0
+       "swell_max": 4.76,
+       "swell_mean": 2.58,
+       "period_mean": 12.48,
+       "dir_mean": 307.0,
+       "wave_max": 6.74,
+       "wind_mean": 31.03,
+       "wind_dir": 286.0
       }
      },
-     "swell_max_mean": 4.96,
-     "swell_max_spread": 2.42,
-     "period_mean": 11.7,
-     "wind_mean": 31.66,
-     "wind_dir": 279.0,
+     "swell_max_mean": 5.43,
+     "swell_max_spread": 1.78,
+     "period_mean": 12.1,
+     "wind_mean": 31.03,
+     "wind_dir": 286.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-20",
-     "lead": 4,
+     "lead": 3,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 7.72,
-       "swell_mean": 6.88,
-       "period_mean": 12.72,
-       "dir_mean": 317.0,
-       "wave_max": 8.68,
-       "wind_mean": 28.47,
-       "wind_dir": 336.0
+       "swell_max": 7.38,
+       "swell_mean": 6.7,
+       "period_mean": 12.59,
+       "dir_mean": 318.0,
+       "wave_max": 8.46,
+       "wind_mean": 26.83,
+       "wind_dir": 340.0
       },
       "gwam": {
-       "swell_max": 6.82,
-       "swell_mean": 6.05,
-       "period_mean": 14.61,
-       "dir_mean": 319.0,
-       "wave_max": 7.86,
-       "wind_mean": 28.47,
-       "wind_dir": 336.0
+       "swell_max": 6.56,
+       "swell_mean": 5.91,
+       "period_mean": 14.47,
+       "dir_mean": 321.0,
+       "wave_max": 7.82,
+       "wind_mean": 26.83,
+       "wind_dir": 340.0
       },
       "ewam": {
-       "swell_max": null,
-       "swell_mean": null,
-       "period_mean": null,
-       "dir_mean": null,
-       "wave_max": null,
-       "wind_mean": 28.47,
-       "wind_dir": 336.0
+       "swell_max": 6.3,
+       "swell_mean": 6.3,
+       "period_mean": 15.65,
+       "dir_mean": 305.0,
+       "wave_max": 7.5,
+       "wind_mean": 26.83,
+       "wind_dir": 340.0
       }
      },
-     "swell_max_mean": 7.27,
-     "swell_max_spread": 0.9,
-     "period_mean": 13.7,
-     "wind_mean": 28.47,
-     "wind_dir": 336.0,
+     "swell_max_mean": 6.75,
+     "swell_max_spread": 1.08,
+     "period_mean": 14.2,
+     "wind_mean": 26.83,
+     "wind_dir": 340.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-21",
-     "lead": 5,
+     "lead": 4,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 4.72,
-       "swell_mean": 3.87,
-       "period_mean": 9.97,
-       "dir_mean": 323.0,
-       "wave_max": 4.78,
-       "wind_mean": 19.46,
-       "wind_dir": 305.0
+       "swell_max": 4.5,
+       "swell_mean": 3.63,
+       "period_mean": 9.87,
+       "dir_mean": 322.0,
+       "wave_max": 4.58,
+       "wind_mean": 14.27,
+       "wind_dir": 322.0
       },
       "gwam": {
-       "swell_max": 4.18,
-       "swell_mean": 3.46,
-       "period_mean": 12.0,
-       "dir_mean": 324.0,
-       "wave_max": 4.24,
-       "wind_mean": 19.46,
-       "wind_dir": 305.0
+       "swell_max": 4.1,
+       "swell_mean": 3.44,
+       "period_mean": 11.93,
+       "dir_mean": 325.0,
+       "wave_max": 4.18,
+       "wind_mean": 14.27,
+       "wind_dir": 322.0
       },
       "ewam": {
        "swell_max": null,
@@ -984,38 +946,38 @@
        "period_mean": null,
        "dir_mean": null,
        "wave_max": null,
-       "wind_mean": 19.46,
-       "wind_dir": 305.0
+       "wind_mean": 14.27,
+       "wind_dir": 322.0
       }
      },
-     "swell_max_mean": 4.45,
-     "swell_max_spread": 0.54,
-     "period_mean": 11.0,
-     "wind_mean": 19.46,
-     "wind_dir": 305.0,
+     "swell_max_mean": 4.3,
+     "swell_max_spread": 0.4,
+     "period_mean": 10.9,
+     "wind_mean": 14.27,
+     "wind_dir": 322.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-22",
-     "lead": 6,
+     "lead": 5,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 2.7,
-       "swell_mean": 2.47,
-       "period_mean": 8.18,
-       "dir_mean": 318.0,
-       "wave_max": 3.24,
-       "wind_mean": 24.31,
-       "wind_dir": 326.0
+       "swell_max": 2.28,
+       "swell_mean": 2.25,
+       "period_mean": 8.21,
+       "dir_mean": 321.0,
+       "wave_max": 2.66,
+       "wind_mean": 23.19,
+       "wind_dir": 313.0
       },
       "gwam": {
-       "swell_max": 2.42,
-       "swell_mean": 2.26,
-       "period_mean": 9.39,
-       "dir_mean": 313.0,
-       "wave_max": 2.7,
-       "wind_mean": 24.31,
-       "wind_dir": 326.0
+       "swell_max": 2.2,
+       "swell_mean": 2.07,
+       "period_mean": 9.58,
+       "dir_mean": 315.0,
+       "wave_max": 2.46,
+       "wind_mean": 23.19,
+       "wind_dir": 313.0
       },
       "ewam": {
        "swell_max": null,
@@ -1023,238 +985,238 @@
        "period_mean": null,
        "dir_mean": null,
        "wave_max": null,
-       "wind_mean": 24.31,
-       "wind_dir": 326.0
+       "wind_mean": 23.19,
+       "wind_dir": 313.0
       }
      },
-     "swell_max_mean": 2.56,
-     "swell_max_spread": 0.28,
+     "swell_max_mean": 2.24,
+     "swell_max_spread": 0.08,
+     "period_mean": 8.9,
+     "wind_mean": 23.19,
+     "wind_dir": 313.0,
+     "surfable_votes": 2
+    },
+    {
+     "date": "2026-12-23",
+     "lead": 6,
+     "models": {
+      "meteofrance_wave": {
+       "swell_max": 2.48,
+       "swell_mean": 2.29,
+       "period_mean": 8.27,
+       "dir_mean": 327.0,
+       "wave_max": 2.7,
+       "wind_mean": 22.25,
+       "wind_dir": 357.0
+      },
+      "gwam": {
+       "swell_max": 1.86,
+       "swell_mean": 1.73,
+       "period_mean": 9.27,
+       "dir_mean": 315.0,
+       "wave_max": 2.06,
+       "wind_mean": 22.25,
+       "wind_dir": 357.0
+      },
+      "ewam": {
+       "swell_max": null,
+       "swell_mean": null,
+       "period_mean": null,
+       "dir_mean": null,
+       "wave_max": null,
+       "wind_mean": 22.25,
+       "wind_dir": 357.0
+      }
+     },
+     "swell_max_mean": 2.17,
+     "swell_max_spread": 0.62,
      "period_mean": 8.8,
-     "wind_mean": 24.31,
-     "wind_dir": 326.0,
-     "surfable_votes": 1
+     "wind_mean": 22.25,
+     "wind_dir": 357.0,
+     "surfable_votes": 2
     }
    ]
   },
   "peniche": {
-   "issued": "2026-12-16",
+   "issued": "2026-12-17",
    "days": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "lead": 0,
      "models": {
       "meteofrance_wave": {
        "swell_max": 2.54,
-       "swell_mean": 2.31,
-       "period_mean": 10.48,
-       "dir_mean": 297.0,
-       "wave_max": 2.58,
-       "wind_mean": 16.65,
-       "wind_dir": 252.0
-      },
-      "gwam": {
-       "swell_max": 2.76,
-       "swell_mean": 2.68,
-       "period_mean": 12.05,
-       "dir_mean": 293.0,
-       "wave_max": 2.82,
-       "wind_mean": 16.65,
-       "wind_dir": 252.0
-      },
-      "ewam": {
-       "swell_max": 2.8,
-       "swell_mean": 2.73,
-       "period_mean": 12.4,
-       "dir_mean": 297.0,
-       "wave_max": 2.84,
-       "wind_mean": 16.65,
-       "wind_dir": 252.0
-      }
-     },
-     "swell_max_mean": 2.7,
-     "swell_max_spread": 0.26,
-     "period_mean": 11.6,
-     "wind_mean": 16.65,
-     "wind_dir": 252.0,
-     "surfable_votes": 0
-    },
-    {
-     "date": "2026-12-17",
-     "lead": 1,
-     "models": {
-      "meteofrance_wave": {
-       "swell_max": 2.48,
-       "swell_mean": 2.41,
-       "period_mean": 9.2,
+       "swell_mean": 2.45,
+       "period_mean": 8.99,
        "dir_mean": 299.0,
-       "wave_max": 2.68,
-       "wind_mean": 14.87,
-       "wind_dir": 262.0
+       "wave_max": 2.56,
+       "wind_mean": 14.21,
+       "wind_dir": 258.0
       },
       "gwam": {
        "swell_max": 2.68,
-       "swell_mean": 2.61,
-       "period_mean": 11.53,
-       "dir_mean": 299.0,
-       "wave_max": 2.76,
-       "wind_mean": 14.87,
-       "wind_dir": 262.0
+       "swell_mean": 2.62,
+       "period_mean": 11.47,
+       "dir_mean": 298.0,
+       "wave_max": 2.78,
+       "wind_mean": 14.21,
+       "wind_dir": 258.0
       },
       "ewam": {
-       "swell_max": 2.7,
-       "swell_mean": 2.6,
-       "period_mean": 11.86,
+       "swell_max": 2.68,
+       "swell_mean": 2.61,
+       "period_mean": 11.8,
        "dir_mean": 302.0,
-       "wave_max": 2.72,
-       "wind_mean": 14.87,
-       "wind_dir": 262.0
+       "wave_max": 2.74,
+       "wind_mean": 14.21,
+       "wind_dir": 258.0
       }
      },
-     "swell_max_mean": 2.62,
-     "swell_max_spread": 0.22,
-     "period_mean": 10.9,
-     "wind_mean": 14.87,
-     "wind_dir": 262.0,
-     "surfable_votes": 1
+     "swell_max_mean": 2.63,
+     "swell_max_spread": 0.14,
+     "period_mean": 10.8,
+     "wind_mean": 14.21,
+     "wind_dir": 258.0,
+     "surfable_votes": 0
     },
     {
      "date": "2026-12-18",
-     "lead": 2,
+     "lead": 1,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 3.72,
-       "swell_mean": 3.45,
-       "period_mean": 9.38,
-       "dir_mean": 302.0,
-       "wave_max": 3.74,
-       "wind_mean": 18.13,
-       "wind_dir": 255.0
+       "swell_max": 3.52,
+       "swell_mean": 3.25,
+       "period_mean": 9.06,
+       "dir_mean": 300.0,
+       "wave_max": 3.56,
+       "wind_mean": 16.93,
+       "wind_dir": 258.0
       },
       "gwam": {
-       "swell_max": 3.34,
-       "swell_mean": 3.18,
-       "period_mean": 10.98,
+       "swell_max": 3.28,
+       "swell_mean": 3.06,
+       "period_mean": 10.78,
        "dir_mean": 303.0,
-       "wave_max": 3.42,
-       "wind_mean": 18.13,
-       "wind_dir": 255.0
+       "wave_max": 3.32,
+       "wind_mean": 16.93,
+       "wind_dir": 258.0
       },
       "ewam": {
-       "swell_max": 3.26,
-       "swell_mean": 3.08,
-       "period_mean": 11.24,
-       "dir_mean": 306.0,
-       "wave_max": 3.32,
-       "wind_mean": 18.13,
-       "wind_dir": 255.0
+       "swell_max": 3.2,
+       "swell_mean": 2.96,
+       "period_mean": 11.06,
+       "dir_mean": 305.0,
+       "wave_max": 3.24,
+       "wind_mean": 16.93,
+       "wind_dir": 258.0
       }
      },
-     "swell_max_mean": 3.44,
-     "swell_max_spread": 0.46,
-     "period_mean": 10.5,
-     "wind_mean": 18.13,
-     "wind_dir": 255.0,
+     "swell_max_mean": 3.33,
+     "swell_max_spread": 0.32,
+     "period_mean": 10.3,
+     "wind_mean": 16.93,
+     "wind_dir": 258.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-19",
-     "lead": 3,
+     "lead": 2,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 5.82,
-       "swell_mean": 3.59,
-       "period_mean": 10.78,
-       "dir_mean": 313.0,
-       "wave_max": 7.04,
-       "wind_mean": 36.44,
-       "wind_dir": 276.0
+       "swell_max": 6.36,
+       "swell_mean": 3.87,
+       "period_mean": 10.99,
+       "dir_mean": 312.0,
+       "wave_max": 7.26,
+       "wind_mean": 36.37,
+       "wind_dir": 284.0
       },
       "gwam": {
-       "swell_max": 6.14,
-       "swell_mean": 3.95,
-       "period_mean": 12.51,
-       "dir_mean": 311.0,
-       "wave_max": 7.32,
-       "wind_mean": 36.44,
-       "wind_dir": 276.0
+       "swell_max": 6.18,
+       "swell_mean": 3.89,
+       "period_mean": 12.71,
+       "dir_mean": 313.0,
+       "wave_max": 7.46,
+       "wind_mean": 36.37,
+       "wind_dir": 284.0
       },
       "ewam": {
-       "swell_max": 5.52,
-       "swell_mean": 3.68,
-       "period_mean": 11.89,
-       "dir_mean": 311.0,
-       "wave_max": 6.5,
-       "wind_mean": 36.44,
-       "wind_dir": 276.0
+       "swell_max": 6.2,
+       "swell_mean": 4.04,
+       "period_mean": 12.21,
+       "dir_mean": 313.0,
+       "wave_max": 6.98,
+       "wind_mean": 36.37,
+       "wind_dir": 284.0
       }
      },
-     "swell_max_mean": 5.83,
-     "swell_max_spread": 0.62,
-     "period_mean": 11.7,
-     "wind_mean": 36.44,
-     "wind_dir": 276.0,
+     "swell_max_mean": 6.25,
+     "swell_max_spread": 0.18,
+     "period_mean": 12.0,
+     "wind_mean": 36.37,
+     "wind_dir": 284.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-20",
-     "lead": 4,
+     "lead": 3,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 7.34,
-       "swell_mean": 6.44,
-       "period_mean": 12.73,
+       "swell_max": 7.18,
+       "swell_mean": 6.32,
+       "period_mean": 12.55,
        "dir_mean": 315.0,
-       "wave_max": 8.04,
-       "wind_mean": 35.57,
-       "wind_dir": 336.0
+       "wave_max": 7.84,
+       "wind_mean": 35.25,
+       "wind_dir": 340.0
       },
       "gwam": {
-       "swell_max": 7.54,
-       "swell_mean": 6.53,
-       "period_mean": 14.51,
-       "dir_mean": 315.0,
-       "wave_max": 8.22,
-       "wind_mean": 35.57,
-       "wind_dir": 336.0
+       "swell_max": 7.22,
+       "swell_mean": 6.38,
+       "period_mean": 14.33,
+       "dir_mean": 318.0,
+       "wave_max": 8.14,
+       "wind_mean": 35.25,
+       "wind_dir": 340.0
       },
       "ewam": {
-       "swell_max": null,
-       "swell_mean": null,
-       "period_mean": null,
-       "dir_mean": null,
-       "wave_max": null,
-       "wind_mean": 35.57,
-       "wind_dir": 336.0
+       "swell_max": 6.58,
+       "swell_mean": 6.58,
+       "period_mean": 15.5,
+       "dir_mean": 318.0,
+       "wave_max": 6.98,
+       "wind_mean": 35.25,
+       "wind_dir": 340.0
       }
      },
-     "swell_max_mean": 7.44,
-     "swell_max_spread": 0.2,
-     "period_mean": 13.6,
-     "wind_mean": 35.57,
-     "wind_dir": 336.0,
+     "swell_max_mean": 6.99,
+     "swell_max_spread": 0.64,
+     "period_mean": 14.1,
+     "wind_mean": 35.25,
+     "wind_dir": 340.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-21",
-     "lead": 5,
+     "lead": 4,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 4.34,
-       "swell_mean": 3.56,
-       "period_mean": 9.73,
+       "swell_max": 4.28,
+       "swell_mean": 3.52,
+       "period_mean": 9.56,
        "dir_mean": 320.0,
-       "wave_max": 4.4,
-       "wind_mean": 17.54,
-       "wind_dir": 300.0
+       "wave_max": 4.34,
+       "wind_mean": 19.49,
+       "wind_dir": 320.0
       },
       "gwam": {
-       "swell_max": 4.32,
-       "swell_mean": 3.56,
-       "period_mean": 11.92,
-       "dir_mean": 321.0,
-       "wave_max": 4.34,
-       "wind_mean": 17.54,
-       "wind_dir": 300.0
+       "swell_max": 4.24,
+       "swell_mean": 3.52,
+       "period_mean": 11.91,
+       "dir_mean": 323.0,
+       "wave_max": 4.3,
+       "wind_mean": 19.49,
+       "wind_dir": 320.0
       },
       "ewam": {
        "swell_max": null,
@@ -1262,38 +1224,38 @@
        "period_mean": null,
        "dir_mean": null,
        "wave_max": null,
-       "wind_mean": 17.54,
-       "wind_dir": 300.0
+       "wind_mean": 19.49,
+       "wind_dir": 320.0
       }
      },
-     "swell_max_mean": 4.33,
-     "swell_max_spread": 0.02,
-     "period_mean": 10.8,
-     "wind_mean": 17.54,
-     "wind_dir": 300.0,
+     "swell_max_mean": 4.26,
+     "swell_max_spread": 0.04,
+     "period_mean": 10.7,
+     "wind_mean": 19.49,
+     "wind_dir": 320.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-22",
-     "lead": 6,
+     "lead": 5,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 2.52,
-       "swell_mean": 2.41,
-       "period_mean": 8.29,
-       "dir_mean": 317.0,
-       "wave_max": 3.1,
-       "wind_mean": 20.11,
-       "wind_dir": 322.0
+       "swell_max": 2.3,
+       "swell_mean": 2.18,
+       "period_mean": 8.04,
+       "dir_mean": 321.0,
+       "wave_max": 2.6,
+       "wind_mean": 17.81,
+       "wind_dir": 310.0
       },
       "gwam": {
-       "swell_max": 2.48,
-       "swell_mean": 2.35,
-       "period_mean": 9.34,
+       "swell_max": 2.34,
+       "swell_mean": 2.25,
+       "period_mean": 9.24,
        "dir_mean": 312.0,
-       "wave_max": 2.78,
-       "wind_mean": 20.11,
-       "wind_dir": 322.0
+       "wave_max": 2.54,
+       "wind_mean": 17.81,
+       "wind_dir": 310.0
       },
       "ewam": {
        "swell_max": null,
@@ -1301,238 +1263,238 @@
        "period_mean": null,
        "dir_mean": null,
        "wave_max": null,
-       "wind_mean": 20.11,
-       "wind_dir": 322.0
+       "wind_mean": 17.81,
+       "wind_dir": 310.0
       }
      },
-     "swell_max_mean": 2.5,
+     "swell_max_mean": 2.32,
      "swell_max_spread": 0.04,
-     "period_mean": 8.8,
-     "wind_mean": 20.11,
-     "wind_dir": 322.0,
-     "surfable_votes": 1
+     "period_mean": 8.6,
+     "wind_mean": 17.81,
+     "wind_dir": 310.0,
+     "surfable_votes": 2
+    },
+    {
+     "date": "2026-12-23",
+     "lead": 6,
+     "models": {
+      "meteofrance_wave": {
+       "swell_max": 2.34,
+       "swell_mean": 2.16,
+       "period_mean": 8.18,
+       "dir_mean": 324.0,
+       "wave_max": 2.6,
+       "wind_mean": 19.89,
+       "wind_dir": 356.0
+      },
+      "gwam": {
+       "swell_max": 1.9,
+       "swell_mean": 1.85,
+       "period_mean": 9.23,
+       "dir_mean": 316.0,
+       "wave_max": 2.08,
+       "wind_mean": 19.89,
+       "wind_dir": 356.0
+      },
+      "ewam": {
+       "swell_max": null,
+       "swell_mean": null,
+       "period_mean": null,
+       "dir_mean": null,
+       "wave_max": null,
+       "wind_mean": 19.89,
+       "wind_dir": 356.0
+      }
+     },
+     "swell_max_mean": 2.12,
+     "swell_max_spread": 0.44,
+     "period_mean": 8.7,
+     "wind_mean": 19.89,
+     "wind_dir": 356.0,
+     "surfable_votes": 2
     }
    ]
   },
   "sagres": {
-   "issued": "2026-12-16",
+   "issued": "2026-12-17",
    "days": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "lead": 0,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 2.38,
-       "swell_mean": 2.1,
-       "period_mean": 11.41,
-       "dir_mean": 302.0,
-       "wave_max": 2.46,
-       "wind_mean": 16.1,
-       "wind_dir": 191.0
-      },
-      "gwam": {
-       "swell_max": 2.52,
-       "swell_mean": 2.29,
-       "period_mean": 12.23,
-       "dir_mean": 296.0,
-       "wave_max": 2.84,
-       "wind_mean": 16.1,
-       "wind_dir": 191.0
-      },
-      "ewam": {
-       "swell_max": 2.42,
-       "swell_mean": 1.98,
-       "period_mean": 11.77,
-       "dir_mean": 284.0,
-       "wave_max": 2.54,
-       "wind_mean": 16.1,
-       "wind_dir": 191.0
-      }
-     },
-     "swell_max_mean": 2.44,
-     "swell_max_spread": 0.14,
-     "period_mean": 11.8,
-     "wind_mean": 16.1,
-     "wind_dir": 191.0,
-     "surfable_votes": 2
-    },
-    {
-     "date": "2026-12-17",
-     "lead": 1,
-     "models": {
-      "meteofrance_wave": {
        "swell_max": 2.56,
-       "swell_mean": 2.49,
-       "period_mean": 9.12,
+       "swell_mean": 2.51,
+       "period_mean": 8.97,
        "dir_mean": 300.0,
-       "wave_max": 2.62,
-       "wind_mean": 12.52,
-       "wind_dir": 297.0
+       "wave_max": 2.74,
+       "wind_mean": 12.97,
+       "wind_dir": 291.0
       },
       "gwam": {
-       "swell_max": 2.62,
-       "swell_mean": 2.47,
-       "period_mean": 10.87,
+       "swell_max": 2.58,
+       "swell_mean": 2.46,
+       "period_mean": 10.89,
        "dir_mean": 297.0,
-       "wave_max": 2.68,
-       "wind_mean": 12.52,
-       "wind_dir": 297.0
+       "wave_max": 2.64,
+       "wind_mean": 12.97,
+       "wind_dir": 291.0
       },
       "ewam": {
        "swell_max": 2.16,
        "swell_mean": 2.02,
-       "period_mean": 10.73,
+       "period_mean": 10.69,
        "dir_mean": 286.0,
-       "wave_max": 2.18,
-       "wind_mean": 12.52,
-       "wind_dir": 297.0
+       "wave_max": 2.16,
+       "wind_mean": 12.97,
+       "wind_dir": 291.0
       }
      },
-     "swell_max_mean": 2.45,
-     "swell_max_spread": 0.46,
+     "swell_max_mean": 2.43,
+     "swell_max_spread": 0.42,
      "period_mean": 10.2,
-     "wind_mean": 12.52,
-     "wind_dir": 297.0,
+     "wind_mean": 12.97,
+     "wind_dir": 291.0,
      "surfable_votes": 1
     },
     {
      "date": "2026-12-18",
-     "lead": 2,
+     "lead": 1,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 3.26,
-       "swell_mean": 2.93,
-       "period_mean": 8.88,
-       "dir_mean": 302.0,
-       "wave_max": 3.28,
-       "wind_mean": 15.04,
-       "wind_dir": 256.0
+       "swell_max": 3.08,
+       "swell_mean": 2.48,
+       "period_mean": 8.52,
+       "dir_mean": 298.0,
+       "wave_max": 3.1,
+       "wind_mean": 14.68,
+       "wind_dir": 262.0
       },
       "gwam": {
-       "swell_max": 2.68,
-       "swell_mean": 2.46,
-       "period_mean": 10.3,
-       "dir_mean": 301.0,
-       "wave_max": 2.76,
-       "wind_mean": 15.04,
-       "wind_dir": 256.0
+       "swell_max": 2.58,
+       "swell_mean": 2.4,
+       "period_mean": 10.14,
+       "dir_mean": 300.0,
+       "wave_max": 2.66,
+       "wind_mean": 14.68,
+       "wind_dir": 262.0
       },
       "ewam": {
-       "swell_max": 2.08,
-       "swell_mean": 1.95,
-       "period_mean": 9.69,
-       "dir_mean": 288.0,
-       "wave_max": 2.18,
-       "wind_mean": 15.04,
-       "wind_dir": 256.0
+       "swell_max": 1.98,
+       "swell_mean": 1.91,
+       "period_mean": 9.6,
+       "dir_mean": 287.0,
+       "wave_max": 2.08,
+       "wind_mean": 14.68,
+       "wind_dir": 262.0
       }
      },
-     "swell_max_mean": 2.67,
-     "swell_max_spread": 1.18,
-     "period_mean": 9.6,
-     "wind_mean": 15.04,
-     "wind_dir": 256.0,
+     "swell_max_mean": 2.55,
+     "swell_max_spread": 1.1,
+     "period_mean": 9.4,
+     "wind_mean": 14.68,
+     "wind_dir": 262.0,
      "surfable_votes": 1
     },
     {
      "date": "2026-12-19",
-     "lead": 3,
+     "lead": 2,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 3.16,
-       "swell_mean": 2.61,
-       "period_mean": 10.33,
-       "dir_mean": 317.0,
+       "swell_max": 3.28,
+       "swell_mean": 2.83,
+       "period_mean": 10.26,
+       "dir_mean": 312.0,
        "wave_max": 4.74,
-       "wind_mean": 29.03,
-       "wind_dir": 281.0
+       "wind_mean": 26.68,
+       "wind_dir": 284.0
       },
       "gwam": {
-       "swell_max": 2.68,
-       "swell_mean": 2.2,
-       "period_mean": 11.42,
+       "swell_max": 2.86,
+       "swell_mean": 2.22,
+       "period_mean": 11.44,
        "dir_mean": 306.0,
-       "wave_max": 4.52,
-       "wind_mean": 29.03,
-       "wind_dir": 281.0
+       "wave_max": 4.5,
+       "wind_mean": 26.68,
+       "wind_dir": 284.0
       },
       "ewam": {
-       "swell_max": 2.14,
-       "swell_mean": 1.93,
-       "period_mean": 10.68,
+       "swell_max": 3.02,
+       "swell_mean": 2.11,
+       "period_mean": 10.57,
        "dir_mean": 291.0,
-       "wave_max": 3.18,
-       "wind_mean": 29.03,
-       "wind_dir": 281.0
+       "wave_max": 3.44,
+       "wind_mean": 26.68,
+       "wind_dir": 284.0
       }
      },
-     "swell_max_mean": 2.66,
-     "swell_max_spread": 1.02,
+     "swell_max_mean": 3.05,
+     "swell_max_spread": 0.42,
      "period_mean": 10.8,
-     "wind_mean": 29.03,
-     "wind_dir": 281.0,
+     "wind_mean": 26.68,
+     "wind_dir": 284.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-20",
-     "lead": 4,
+     "lead": 3,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 6.56,
-       "swell_mean": 6.13,
-       "period_mean": 12.87,
-       "dir_mean": 317.0,
-       "wave_max": 7.46,
-       "wind_mean": 27.16,
-       "wind_dir": 334.0
+       "swell_max": 6.36,
+       "swell_mean": 5.91,
+       "period_mean": 12.74,
+       "dir_mean": 318.0,
+       "wave_max": 7.2,
+       "wind_mean": 26.78,
+       "wind_dir": 335.0
       },
       "gwam": {
        "swell_max": 5.96,
-       "swell_mean": 5.5,
-       "period_mean": 14.35,
-       "dir_mean": 315.0,
-       "wave_max": 6.44,
-       "wind_mean": 27.16,
-       "wind_dir": 334.0
+       "swell_mean": 5.4,
+       "period_mean": 14.18,
+       "dir_mean": 317.0,
+       "wave_max": 6.4,
+       "wind_mean": 26.78,
+       "wind_dir": 335.0
       },
       "ewam": {
-       "swell_max": null,
-       "swell_mean": null,
-       "period_mean": null,
-       "dir_mean": null,
-       "wave_max": null,
-       "wind_mean": 27.16,
-       "wind_dir": 334.0
+       "swell_max": 4.46,
+       "swell_mean": 4.46,
+       "period_mean": 14.05,
+       "dir_mean": 298.0,
+       "wave_max": 4.62,
+       "wind_mean": 26.78,
+       "wind_dir": 335.0
       }
      },
-     "swell_max_mean": 6.26,
-     "swell_max_spread": 0.6,
-     "period_mean": 13.6,
-     "wind_mean": 27.16,
-     "wind_dir": 334.0,
+     "swell_max_mean": 5.59,
+     "swell_max_spread": 1.9,
+     "period_mean": 13.7,
+     "wind_mean": 26.78,
+     "wind_dir": 335.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-21",
-     "lead": 5,
+     "lead": 4,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 4.2,
-       "swell_mean": 3.48,
-       "period_mean": 10.35,
-       "dir_mean": 318.0,
-       "wave_max": 4.32,
-       "wind_mean": 13.23,
-       "wind_dir": 315.0
+       "swell_max": 4.0,
+       "swell_mean": 3.17,
+       "period_mean": 10.47,
+       "dir_mean": 321.0,
+       "wave_max": 4.12,
+       "wind_mean": 13.16,
+       "wind_dir": 331.0
       },
       "gwam": {
-       "swell_max": 3.74,
-       "swell_mean": 3.15,
-       "period_mean": 12.33,
-       "dir_mean": 316.0,
-       "wave_max": 3.76,
-       "wind_mean": 13.23,
-       "wind_dir": 315.0
+       "swell_max": 3.62,
+       "swell_mean": 3.06,
+       "period_mean": 12.27,
+       "dir_mean": 317.0,
+       "wave_max": 3.64,
+       "wind_mean": 13.16,
+       "wind_dir": 331.0
       },
       "ewam": {
        "swell_max": null,
@@ -1540,38 +1502,38 @@
        "period_mean": null,
        "dir_mean": null,
        "wave_max": null,
-       "wind_mean": 13.23,
-       "wind_dir": 315.0
+       "wind_mean": 13.16,
+       "wind_dir": 331.0
       }
      },
-     "swell_max_mean": 3.97,
-     "swell_max_spread": 0.46,
-     "period_mean": 11.3,
-     "wind_mean": 13.23,
-     "wind_dir": 315.0,
+     "swell_max_mean": 3.81,
+     "swell_max_spread": 0.38,
+     "period_mean": 11.4,
+     "wind_mean": 13.16,
+     "wind_dir": 331.0,
      "surfable_votes": 0
     },
     {
      "date": "2026-12-22",
-     "lead": 6,
+     "lead": 5,
      "models": {
       "meteofrance_wave": {
-       "swell_max": 2.14,
-       "swell_mean": 1.88,
-       "period_mean": 8.87,
-       "dir_mean": 318.0,
-       "wave_max": 2.58,
-       "wind_mean": 20.68,
-       "wind_dir": 317.0
+       "swell_max": 2.04,
+       "swell_mean": 1.73,
+       "period_mean": 8.54,
+       "dir_mean": 316.0,
+       "wave_max": 2.12,
+       "wind_mean": 18.33,
+       "wind_dir": 312.0
       },
       "gwam": {
-       "swell_max": 2.12,
-       "swell_mean": 1.92,
-       "period_mean": 9.62,
-       "dir_mean": 309.0,
-       "wave_max": 2.2,
-       "wind_mean": 20.68,
-       "wind_dir": 317.0
+       "swell_max": 2.02,
+       "swell_mean": 1.77,
+       "period_mean": 9.99,
+       "dir_mean": 310.0,
+       "wave_max": 2.06,
+       "wind_mean": 18.33,
+       "wind_dir": 312.0
       },
       "ewam": {
        "swell_max": null,
@@ -1579,16 +1541,55 @@
        "period_mean": null,
        "dir_mean": null,
        "wave_max": null,
-       "wind_mean": 20.68,
-       "wind_dir": 317.0
+       "wind_mean": 18.33,
+       "wind_dir": 312.0
       }
      },
-     "swell_max_mean": 2.13,
+     "swell_max_mean": 2.03,
      "swell_max_spread": 0.02,
-     "period_mean": 9.2,
-     "wind_mean": 20.68,
-     "wind_dir": 317.0,
+     "period_mean": 9.3,
+     "wind_mean": 18.33,
+     "wind_dir": 312.0,
      "surfable_votes": 2
+    },
+    {
+     "date": "2026-12-23",
+     "lead": 6,
+     "models": {
+      "meteofrance_wave": {
+       "swell_max": 1.76,
+       "swell_mean": 1.54,
+       "period_mean": 7.66,
+       "dir_mean": 317.0,
+       "wave_max": 2.26,
+       "wind_mean": 21.47,
+       "wind_dir": 349.0
+      },
+      "gwam": {
+       "swell_max": 1.52,
+       "swell_mean": 1.46,
+       "period_mean": 8.76,
+       "dir_mean": 310.0,
+       "wave_max": 1.96,
+       "wind_mean": 21.47,
+       "wind_dir": 349.0
+      },
+      "ewam": {
+       "swell_max": null,
+       "swell_mean": null,
+       "period_mean": null,
+       "dir_mean": null,
+       "wave_max": null,
+       "wind_mean": 21.47,
+       "wind_dir": 349.0
+      }
+     },
+     "swell_max_mean": 1.64,
+     "swell_max_spread": 0.24,
+     "period_mean": 8.2,
+     "wind_mean": 21.47,
+     "wind_dir": 349.0,
+     "surfable_votes": 1
     }
    ]
   }
@@ -1597,35 +1598,35 @@
   "ericeira": {
    "ewam": {
     "0": {
-     "n": 89,
+     "n": 90,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
      "mae_swell": 0.253,
-     "bias_swell": -0.062,
-     "rmse_swell": 0.336,
-     "mae_period": 1.41,
+     "bias_swell": -0.063,
+     "rmse_swell": 0.334,
+     "mae_period": 1.4,
      "spearman_swell": 0.947,
      "mae_swell_ci95": [
       0.189,
-      0.338
+      0.337
      ],
      "bias_swell_ci95": [
       -0.157,
-      0.02
+      0.018
      ],
      "binary": {
-      "n": 89,
+      "n": 90,
       "hits": 32,
       "misses": 4,
       "false_alarms": 24,
-      "correct_negatives": 29,
+      "correct_negatives": 30,
       "pod": 0.889,
       "far": 0.429,
       "p_surfable_given_yes": 0.571,
-      "p_surfable_given_no": 0.121,
-      "base_rate": 0.404,
+      "p_surfable_given_no": 0.118,
+      "base_rate": 0.4,
       "p_surfable_given_yes_ci95": [
        0.341,
        0.725
@@ -1633,7 +1634,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 89,
+       "n": 90,
        "hits": 41,
        "false_alarms": 19,
        "pod": 0.891,
@@ -1641,7 +1642,7 @@
        "p_surfable_given_yes": 0.683
       },
       "period 9 s": {
-       "n": 89,
+       "n": 90,
        "hits": 22,
        "false_alarms": 25,
        "pod": 0.88,
@@ -1649,7 +1650,7 @@
        "p_surfable_given_yes": 0.468
       },
       "wind 20": {
-       "n": 89,
+       "n": 90,
        "hits": 31,
        "false_alarms": 24,
        "pod": 0.886,
@@ -1657,7 +1658,7 @@
        "p_surfable_given_yes": 0.564
       },
       "wind 30": {
-       "n": 89,
+       "n": 90,
        "hits": 32,
        "false_alarms": 24,
        "pod": 0.842,
@@ -1665,45 +1666,45 @@
        "p_surfable_given_yes": 0.571
       },
       "height 0.8\u20133.0": {
-       "n": 89,
-       "hits": 48,
+       "n": 90,
+       "hits": 49,
        "false_alarms": 26,
        "pod": 1.0,
-       "far": 0.351,
-       "p_surfable_given_yes": 0.649
+       "far": 0.347,
+       "p_surfable_given_yes": 0.653
       }
      }
     },
     "1": {
-     "n": 88,
+     "n": 89,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.279,
+     "mae_swell": 0.277,
      "bias_swell": -0.132,
-     "rmse_swell": 0.368,
+     "rmse_swell": 0.366,
      "mae_period": 1.28,
-     "spearman_swell": 0.947,
+     "spearman_swell": 0.948,
      "mae_swell_ci95": [
       0.197,
-      0.38
+      0.377
      ],
      "bias_swell_ci95": [
       -0.258,
-      -0.024
+      -0.026
      ],
      "binary": {
-      "n": 88,
+      "n": 89,
       "hits": 35,
       "misses": 0,
       "false_alarms": 27,
-      "correct_negatives": 26,
+      "correct_negatives": 27,
       "pod": 1.0,
       "far": 0.435,
       "p_surfable_given_yes": 0.565,
       "p_surfable_given_no": 0.0,
-      "base_rate": 0.398,
+      "base_rate": 0.393,
       "p_surfable_given_yes_ci95": [
        0.389,
        0.704
@@ -1711,7 +1712,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 88,
+       "n": 89,
        "hits": 44,
        "false_alarms": 22,
        "pod": 0.978,
@@ -1719,7 +1720,7 @@
        "p_surfable_given_yes": 0.667
       },
       "period 9 s": {
-       "n": 88,
+       "n": 89,
        "hits": 25,
        "false_alarms": 28,
        "pod": 1.0,
@@ -1727,7 +1728,7 @@
        "p_surfable_given_yes": 0.472
       },
       "wind 20": {
-       "n": 88,
+       "n": 89,
        "hits": 34,
        "false_alarms": 27,
        "pod": 1.0,
@@ -1735,7 +1736,7 @@
        "p_surfable_given_yes": 0.557
       },
       "wind 30": {
-       "n": 88,
+       "n": 89,
        "hits": 36,
        "false_alarms": 27,
        "pod": 0.973,
@@ -1743,12 +1744,12 @@
        "p_surfable_given_yes": 0.571
       },
       "height 0.8\u20133.0": {
-       "n": 88,
-       "hits": 46,
+       "n": 89,
+       "hits": 47,
        "false_alarms": 28,
        "pod": 1.0,
-       "far": 0.378,
-       "p_surfable_given_yes": 0.622
+       "far": 0.373,
+       "p_surfable_given_yes": 0.627
       }
      }
     },
@@ -1831,35 +1832,35 @@
      }
     },
     "3": {
-     "n": 86,
+     "n": 87,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.406,
-     "bias_swell": -0.343,
-     "rmse_swell": 0.571,
+     "mae_swell": 0.403,
+     "bias_swell": -0.341,
+     "rmse_swell": 0.568,
      "mae_period": 1.17,
      "spearman_swell": 0.893,
      "mae_swell_ci95": [
-      0.298,
-      0.538
+      0.296,
+      0.533
      ],
      "bias_swell_ci95": [
-      -0.5,
+      -0.495,
       -0.214
      ],
      "binary": {
-      "n": 86,
+      "n": 87,
       "hits": 35,
       "misses": 0,
       "false_alarms": 33,
-      "correct_negatives": 18,
+      "correct_negatives": 19,
       "pod": 1.0,
       "far": 0.485,
       "p_surfable_given_yes": 0.515,
       "p_surfable_given_no": 0.0,
-      "base_rate": 0.407,
+      "base_rate": 0.402,
       "p_surfable_given_yes_ci95": [
        0.338,
        0.672
@@ -1867,7 +1868,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 86,
+       "n": 87,
        "hits": 43,
        "false_alarms": 27,
        "pod": 0.956,
@@ -1875,7 +1876,7 @@
        "p_surfable_given_yes": 0.614
       },
       "period 9 s": {
-       "n": 86,
+       "n": 87,
        "hits": 25,
        "false_alarms": 30,
        "pod": 1.0,
@@ -1883,7 +1884,7 @@
        "p_surfable_given_yes": 0.455
       },
       "wind 20": {
-       "n": 86,
+       "n": 87,
        "hits": 34,
        "false_alarms": 31,
        "pod": 1.0,
@@ -1891,7 +1892,7 @@
        "p_surfable_given_yes": 0.523
       },
       "wind 30": {
-       "n": 86,
+       "n": 87,
        "hits": 37,
        "false_alarms": 33,
        "pod": 1.0,
@@ -1899,47 +1900,47 @@
        "p_surfable_given_yes": 0.529
       },
       "height 0.8\u20133.0": {
-       "n": 86,
-       "hits": 47,
+       "n": 87,
+       "hits": 48,
        "false_alarms": 28,
        "pod": 1.0,
-       "far": 0.373,
-       "p_surfable_given_yes": 0.627
+       "far": 0.368,
+       "p_surfable_given_yes": 0.632
       }
      }
     }
    },
    "gwam": {
     "0": {
-     "n": 89,
+     "n": 90,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.275,
+     "mae_swell": 0.272,
      "bias_swell": -0.008,
-     "rmse_swell": 0.414,
-     "mae_period": 1.49,
-     "spearman_swell": 0.909,
+     "rmse_swell": 0.411,
+     "mae_period": 1.48,
+     "spearman_swell": 0.911,
      "mae_swell_ci95": [
-      0.206,
-      0.343
+      0.204,
+      0.341
      ],
      "bias_swell_ci95": [
       -0.105,
-      0.089
+      0.086
      ],
      "binary": {
-      "n": 89,
+      "n": 90,
       "hits": 32,
       "misses": 4,
       "false_alarms": 27,
-      "correct_negatives": 26,
+      "correct_negatives": 27,
       "pod": 0.889,
       "far": 0.458,
       "p_surfable_given_yes": 0.542,
-      "p_surfable_given_no": 0.133,
-      "base_rate": 0.404,
+      "p_surfable_given_no": 0.129,
+      "base_rate": 0.4,
       "p_surfable_given_yes_ci95": [
        0.326,
        0.712
@@ -1947,7 +1948,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 89,
+       "n": 90,
        "hits": 42,
        "false_alarms": 20,
        "pod": 0.913,
@@ -1955,7 +1956,7 @@
        "p_surfable_given_yes": 0.677
       },
       "period 9 s": {
-       "n": 89,
+       "n": 90,
        "hits": 22,
        "false_alarms": 25,
        "pod": 0.88,
@@ -1963,7 +1964,7 @@
        "p_surfable_given_yes": 0.468
       },
       "wind 20": {
-       "n": 89,
+       "n": 90,
        "hits": 31,
        "false_alarms": 26,
        "pod": 0.886,
@@ -1971,7 +1972,7 @@
        "p_surfable_given_yes": 0.544
       },
       "wind 30": {
-       "n": 89,
+       "n": 90,
        "hits": 32,
        "false_alarms": 27,
        "pod": 0.842,
@@ -1979,45 +1980,45 @@
        "p_surfable_given_yes": 0.542
       },
       "height 0.8\u20133.0": {
-       "n": 89,
-       "hits": 47,
+       "n": 90,
+       "hits": 48,
        "false_alarms": 23,
-       "pod": 0.979,
-       "far": 0.329,
-       "p_surfable_given_yes": 0.671
+       "pod": 0.98,
+       "far": 0.324,
+       "p_surfable_given_yes": 0.676
       }
      }
     },
     "1": {
-     "n": 88,
+     "n": 89,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.292,
-     "bias_swell": -0.085,
-     "rmse_swell": 0.433,
-     "mae_period": 1.37,
-     "spearman_swell": 0.903,
+     "mae_swell": 0.289,
+     "bias_swell": -0.083,
+     "rmse_swell": 0.431,
+     "mae_period": 1.36,
+     "spearman_swell": 0.905,
      "mae_swell_ci95": [
-      0.213,
-      0.377
+      0.21,
+      0.374
      ],
      "bias_swell_ci95": [
-      -0.209,
+      -0.208,
       0.034
      ],
      "binary": {
-      "n": 88,
+      "n": 89,
       "hits": 35,
       "misses": 0,
       "false_alarms": 24,
-      "correct_negatives": 29,
+      "correct_negatives": 30,
       "pod": 1.0,
       "far": 0.407,
       "p_surfable_given_yes": 0.593,
       "p_surfable_given_no": 0.0,
-      "base_rate": 0.398,
+      "base_rate": 0.393,
       "p_surfable_given_yes_ci95": [
        0.404,
        0.737
@@ -2025,7 +2026,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 88,
+       "n": 89,
        "hits": 44,
        "false_alarms": 20,
        "pod": 0.978,
@@ -2033,7 +2034,7 @@
        "p_surfable_given_yes": 0.688
       },
       "period 9 s": {
-       "n": 88,
+       "n": 89,
        "hits": 25,
        "false_alarms": 26,
        "pod": 1.0,
@@ -2041,7 +2042,7 @@
        "p_surfable_given_yes": 0.49
       },
       "wind 20": {
-       "n": 88,
+       "n": 89,
        "hits": 34,
        "false_alarms": 24,
        "pod": 1.0,
@@ -2049,7 +2050,7 @@
        "p_surfable_given_yes": 0.586
       },
       "wind 30": {
-       "n": 88,
+       "n": 89,
        "hits": 36,
        "false_alarms": 24,
        "pod": 0.973,
@@ -2057,12 +2058,12 @@
        "p_surfable_given_yes": 0.6
       },
       "height 0.8\u20133.0": {
-       "n": 88,
-       "hits": 46,
+       "n": 89,
+       "hits": 47,
        "false_alarms": 26,
        "pod": 1.0,
-       "far": 0.361,
-       "p_surfable_given_yes": 0.639
+       "far": 0.356,
+       "p_surfable_given_yes": 0.644
       }
      }
     },
@@ -2145,35 +2146,35 @@
      }
     },
     "3": {
-     "n": 87,
+     "n": 88,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.281,
-     "bias_swell": -0.12,
-     "rmse_swell": 0.36,
-     "mae_period": 1.28,
-     "spearman_swell": 0.923,
+     "mae_swell": 0.279,
+     "bias_swell": -0.118,
+     "rmse_swell": 0.358,
+     "mae_period": 1.27,
+     "spearman_swell": 0.924,
      "mae_swell_ci95": [
-      0.22,
+      0.214,
       0.356
      ],
      "bias_swell_ci95": [
-      -0.225,
-      -0.018
+      -0.221,
+      -0.017
      ],
      "binary": {
-      "n": 87,
+      "n": 88,
       "hits": 36,
       "misses": 0,
       "false_alarms": 26,
-      "correct_negatives": 25,
+      "correct_negatives": 26,
       "pod": 1.0,
       "far": 0.419,
       "p_surfable_given_yes": 0.581,
       "p_surfable_given_no": 0.0,
-      "base_rate": 0.414,
+      "base_rate": 0.409,
       "p_surfable_given_yes_ci95": [
        0.396,
        0.731
@@ -2181,7 +2182,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 87,
+       "n": 88,
        "hits": 44,
        "false_alarms": 21,
        "pod": 0.957,
@@ -2189,7 +2190,7 @@
        "p_surfable_given_yes": 0.677
       },
       "period 9 s": {
-       "n": 87,
+       "n": 88,
        "hits": 26,
        "false_alarms": 27,
        "pod": 1.0,
@@ -2197,7 +2198,7 @@
        "p_surfable_given_yes": 0.491
       },
       "wind 20": {
-       "n": 87,
+       "n": 88,
        "hits": 35,
        "false_alarms": 26,
        "pod": 1.0,
@@ -2205,7 +2206,7 @@
        "p_surfable_given_yes": 0.574
       },
       "wind 30": {
-       "n": 87,
+       "n": 88,
        "hits": 37,
        "false_alarms": 26,
        "pod": 0.974,
@@ -2213,45 +2214,45 @@
        "p_surfable_given_yes": 0.587
       },
       "height 0.8\u20133.0": {
-       "n": 87,
-       "hits": 48,
+       "n": 88,
+       "hits": 49,
        "false_alarms": 24,
        "pod": 1.0,
-       "far": 0.333,
-       "p_surfable_given_yes": 0.667
+       "far": 0.329,
+       "p_surfable_given_yes": 0.671
       }
      }
     },
     "4": {
-     "n": 86,
+     "n": 87,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.302,
+     "mae_swell": 0.3,
      "bias_swell": -0.165,
-     "rmse_swell": 0.391,
-     "mae_period": 1.21,
+     "rmse_swell": 0.389,
+     "mae_period": 1.2,
      "spearman_swell": 0.917,
      "mae_swell_ci95": [
-      0.248,
-      0.358
+      0.245,
+      0.356
      ],
      "bias_swell_ci95": [
-      -0.268,
+      -0.267,
       -0.068
      ],
      "binary": {
-      "n": 86,
+      "n": 87,
       "hits": 35,
       "misses": 1,
       "false_alarms": 28,
-      "correct_negatives": 22,
+      "correct_negatives": 23,
       "pod": 0.972,
       "far": 0.444,
       "p_surfable_given_yes": 0.556,
-      "p_surfable_given_no": 0.043,
-      "base_rate": 0.419,
+      "p_surfable_given_no": 0.042,
+      "base_rate": 0.414,
       "p_surfable_given_yes_ci95": [
        0.375,
        0.703
@@ -2259,7 +2260,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 86,
+       "n": 87,
        "hits": 43,
        "false_alarms": 25,
        "pod": 0.956,
@@ -2267,7 +2268,7 @@
        "p_surfable_given_yes": 0.632
       },
       "period 9 s": {
-       "n": 86,
+       "n": 87,
        "hits": 24,
        "false_alarms": 26,
        "pod": 0.96,
@@ -2275,7 +2276,7 @@
        "p_surfable_given_yes": 0.48
       },
       "wind 20": {
-       "n": 86,
+       "n": 87,
        "hits": 34,
        "false_alarms": 28,
        "pod": 0.971,
@@ -2283,7 +2284,7 @@
        "p_surfable_given_yes": 0.548
       },
       "wind 30": {
-       "n": 86,
+       "n": 87,
        "hits": 37,
        "false_alarms": 28,
        "pod": 0.974,
@@ -2291,45 +2292,45 @@
        "p_surfable_given_yes": 0.569
       },
       "height 0.8\u20133.0": {
-       "n": 86,
-       "hits": 48,
+       "n": 87,
+       "hits": 49,
        "false_alarms": 23,
        "pod": 1.0,
-       "far": 0.324,
-       "p_surfable_given_yes": 0.676
+       "far": 0.319,
+       "p_surfable_given_yes": 0.681
       }
      }
     },
     "5": {
-     "n": 85,
+     "n": 86,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.38,
-     "bias_swell": -0.236,
-     "rmse_swell": 0.544,
-     "mae_period": 1.17,
+     "mae_swell": 0.376,
+     "bias_swell": -0.232,
+     "rmse_swell": 0.541,
+     "mae_period": 1.16,
      "spearman_swell": 0.866,
      "mae_swell_ci95": [
-      0.277,
-      0.506
+      0.271,
+      0.501
      ],
      "bias_swell_ci95": [
-      -0.398,
-      -0.096
+      -0.394,
+      -0.094
      ],
      "binary": {
-      "n": 85,
+      "n": 86,
       "hits": 35,
       "misses": 0,
       "false_alarms": 30,
-      "correct_negatives": 20,
+      "correct_negatives": 21,
       "pod": 1.0,
       "far": 0.462,
       "p_surfable_given_yes": 0.538,
       "p_surfable_given_no": 0.0,
-      "base_rate": 0.412,
+      "base_rate": 0.407,
       "p_surfable_given_yes_ci95": [
        0.36,
        0.694
@@ -2337,7 +2338,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 85,
+       "n": 86,
        "hits": 42,
        "false_alarms": 26,
        "pod": 0.955,
@@ -2345,7 +2346,7 @@
        "p_surfable_given_yes": 0.618
       },
       "period 9 s": {
-       "n": 85,
+       "n": 86,
        "hits": 25,
        "false_alarms": 30,
        "pod": 1.0,
@@ -2353,7 +2354,7 @@
        "p_surfable_given_yes": 0.455
       },
       "wind 20": {
-       "n": 85,
+       "n": 86,
        "hits": 34,
        "false_alarms": 28,
        "pod": 1.0,
@@ -2361,7 +2362,7 @@
        "p_surfable_given_yes": 0.548
       },
       "wind 30": {
-       "n": 85,
+       "n": 86,
        "hits": 37,
        "false_alarms": 28,
        "pod": 1.0,
@@ -2369,45 +2370,45 @@
        "p_surfable_given_yes": 0.569
       },
       "height 0.8\u20133.0": {
-       "n": 85,
-       "hits": 47,
+       "n": 86,
+       "hits": 48,
        "false_alarms": 27,
        "pod": 1.0,
-       "far": 0.365,
-       "p_surfable_given_yes": 0.635
+       "far": 0.36,
+       "p_surfable_given_yes": 0.64
       }
      }
     },
     "6": {
-     "n": 84,
+     "n": 85,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.402,
-     "bias_swell": -0.107,
-     "rmse_swell": 0.563,
-     "mae_period": 1.3,
-     "spearman_swell": 0.795,
+     "mae_swell": 0.4,
+     "bias_swell": -0.104,
+     "rmse_swell": 0.56,
+     "mae_period": 1.29,
+     "spearman_swell": 0.797,
      "mae_swell_ci95": [
-      0.313,
-      0.522
+      0.309,
+      0.514
      ],
      "bias_swell_ci95": [
-      -0.213,
-      -0.001
+      -0.208,
+      0.001
      ],
      "binary": {
-      "n": 84,
+      "n": 85,
       "hits": 33,
       "misses": 1,
       "false_alarms": 29,
-      "correct_negatives": 21,
+      "correct_negatives": 22,
       "pod": 0.971,
       "far": 0.468,
       "p_surfable_given_yes": 0.532,
-      "p_surfable_given_no": 0.045,
-      "base_rate": 0.405,
+      "p_surfable_given_no": 0.043,
+      "base_rate": 0.4,
       "p_surfable_given_yes_ci95": [
        0.322,
        0.7
@@ -2415,7 +2416,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 84,
+       "n": 85,
        "hits": 41,
        "false_alarms": 26,
        "pod": 0.932,
@@ -2423,7 +2424,7 @@
        "p_surfable_given_yes": 0.612
       },
       "period 9 s": {
-       "n": 84,
+       "n": 85,
        "hits": 23,
        "false_alarms": 31,
        "pod": 0.958,
@@ -2431,7 +2432,7 @@
        "p_surfable_given_yes": 0.426
       },
       "wind 20": {
-       "n": 84,
+       "n": 85,
        "hits": 31,
        "false_alarms": 28,
        "pod": 0.939,
@@ -2439,7 +2440,7 @@
        "p_surfable_given_yes": 0.525
       },
       "wind 30": {
-       "n": 84,
+       "n": 85,
        "hits": 35,
        "false_alarms": 27,
        "pod": 0.972,
@@ -2447,25 +2448,25 @@
        "p_surfable_given_yes": 0.565
       },
       "height 0.8\u20133.0": {
-       "n": 84,
-       "hits": 44,
+       "n": 85,
+       "hits": 45,
        "false_alarms": 23,
        "pod": 0.978,
-       "far": 0.343,
-       "p_surfable_given_yes": 0.657
+       "far": 0.338,
+       "p_surfable_given_yes": 0.662
       }
      }
     }
    },
    "meteofrance_wave": {
     "0": {
-     "n": 89,
+     "n": 90,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
      "mae_swell": 0.115,
-     "bias_swell": -0.054,
+     "bias_swell": -0.055,
      "rmse_swell": 0.151,
      "mae_period": 0.27,
      "spearman_swell": 0.984,
@@ -2478,16 +2479,16 @@
       -0.034
      ],
      "binary": {
-      "n": 89,
+      "n": 90,
       "hits": 33,
       "misses": 3,
       "false_alarms": 2,
-      "correct_negatives": 51,
+      "correct_negatives": 52,
       "pod": 0.917,
       "far": 0.057,
       "p_surfable_given_yes": 0.943,
-      "p_surfable_given_no": 0.056,
-      "base_rate": 0.404,
+      "p_surfable_given_no": 0.055,
+      "base_rate": 0.4,
       "p_surfable_given_yes_ci95": [
        0.857,
        1.0
@@ -2495,7 +2496,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 89,
+       "n": 90,
        "hits": 42,
        "false_alarms": 3,
        "pod": 0.913,
@@ -2503,7 +2504,7 @@
        "p_surfable_given_yes": 0.933
       },
       "period 9 s": {
-       "n": 89,
+       "n": 90,
        "hits": 21,
        "false_alarms": 2,
        "pod": 0.84,
@@ -2511,7 +2512,7 @@
        "p_surfable_given_yes": 0.913
       },
       "wind 20": {
-       "n": 89,
+       "n": 90,
        "hits": 32,
        "false_alarms": 3,
        "pod": 0.914,
@@ -2519,7 +2520,7 @@
        "p_surfable_given_yes": 0.914
       },
       "wind 30": {
-       "n": 89,
+       "n": 90,
        "hits": 34,
        "false_alarms": 2,
        "pod": 0.895,
@@ -2527,45 +2528,45 @@
        "p_surfable_given_yes": 0.944
       },
       "height 0.8\u20133.0": {
-       "n": 89,
-       "hits": 46,
+       "n": 90,
+       "hits": 47,
        "false_alarms": 1,
-       "pod": 0.958,
+       "pod": 0.959,
        "far": 0.021,
        "p_surfable_given_yes": 0.979
       }
      }
     },
     "1": {
-     "n": 88,
+     "n": 89,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
-     "mae_swell": 0.176,
+     "mae_swell": 0.175,
      "bias_swell": -0.095,
-     "rmse_swell": 0.214,
+     "rmse_swell": 0.213,
      "mae_period": 0.35,
      "spearman_swell": 0.974,
      "mae_swell_ci95": [
-      0.152,
-      0.202
+      0.151,
+      0.201
      ],
      "bias_swell_ci95": [
       -0.13,
       -0.063
      ],
      "binary": {
-      "n": 88,
+      "n": 89,
       "hits": 30,
       "misses": 5,
       "false_alarms": 4,
-      "correct_negatives": 49,
+      "correct_negatives": 50,
       "pod": 0.857,
       "far": 0.118,
       "p_surfable_given_yes": 0.882,
-      "p_surfable_given_no": 0.093,
-      "base_rate": 0.398,
+      "p_surfable_given_no": 0.091,
+      "base_rate": 0.393,
       "p_surfable_given_yes_ci95": [
        0.75,
        1.0
@@ -2573,7 +2574,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 88,
+       "n": 89,
        "hits": 41,
        "false_alarms": 4,
        "pod": 0.911,
@@ -2581,7 +2582,7 @@
        "p_surfable_given_yes": 0.911
       },
       "period 9 s": {
-       "n": 88,
+       "n": 89,
        "hits": 22,
        "false_alarms": 3,
        "pod": 0.88,
@@ -2589,7 +2590,7 @@
        "p_surfable_given_yes": 0.88
       },
       "wind 20": {
-       "n": 88,
+       "n": 89,
        "hits": 29,
        "false_alarms": 5,
        "pod": 0.853,
@@ -2597,7 +2598,7 @@
        "p_surfable_given_yes": 0.853
       },
       "wind 30": {
-       "n": 88,
+       "n": 89,
        "hits": 31,
        "false_alarms": 5,
        "pod": 0.838,
@@ -2605,12 +2606,12 @@
        "p_surfable_given_yes": 0.861
       },
       "height 0.8\u20133.0": {
-       "n": 88,
-       "hits": 42,
+       "n": 89,
+       "hits": 43,
        "false_alarms": 2,
-       "pod": 0.913,
-       "far": 0.045,
-       "p_surfable_given_yes": 0.955
+       "pod": 0.915,
+       "far": 0.044,
+       "p_surfable_given_yes": 0.956
       }
      }
     },
@@ -2693,35 +2694,35 @@
      }
     },
     "3": {
-     "n": 87,
+     "n": 88,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
      "mae_swell": 0.24,
-     "bias_swell": -0.158,
-     "rmse_swell": 0.297,
+     "bias_swell": -0.159,
+     "rmse_swell": 0.296,
      "mae_period": 0.47,
      "spearman_swell": 0.962,
      "mae_swell_ci95": [
       0.198,
-      0.287
+      0.285
      ],
      "bias_swell_ci95": [
       -0.221,
       -0.096
      ],
      "binary": {
-      "n": 87,
+      "n": 88,
       "hits": 31,
       "misses": 5,
       "false_alarms": 8,
-      "correct_negatives": 43,
+      "correct_negatives": 44,
       "pod": 0.861,
       "far": 0.205,
       "p_surfable_given_yes": 0.795,
-      "p_surfable_given_no": 0.104,
-      "base_rate": 0.414,
+      "p_surfable_given_no": 0.102,
+      "base_rate": 0.409,
       "p_surfable_given_yes_ci95": [
        0.63,
        0.923
@@ -2729,7 +2730,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 87,
+       "n": 88,
        "hits": 40,
        "false_alarms": 11,
        "pod": 0.87,
@@ -2737,7 +2738,7 @@
        "p_surfable_given_yes": 0.784
       },
       "period 9 s": {
-       "n": 87,
+       "n": 88,
        "hits": 22,
        "false_alarms": 5,
        "pod": 0.846,
@@ -2745,7 +2746,7 @@
        "p_surfable_given_yes": 0.815
       },
       "wind 20": {
-       "n": 87,
+       "n": 88,
        "hits": 30,
        "false_alarms": 8,
        "pod": 0.857,
@@ -2753,7 +2754,7 @@
        "p_surfable_given_yes": 0.789
       },
       "wind 30": {
-       "n": 87,
+       "n": 88,
        "hits": 32,
        "false_alarms": 7,
        "pod": 0.842,
@@ -2761,24 +2762,24 @@
        "p_surfable_given_yes": 0.821
       },
       "height 0.8\u20133.0": {
-       "n": 87,
-       "hits": 43,
+       "n": 88,
+       "hits": 44,
        "false_alarms": 4,
-       "pod": 0.896,
-       "far": 0.085,
-       "p_surfable_given_yes": 0.915
+       "pod": 0.898,
+       "far": 0.083,
+       "p_surfable_given_yes": 0.917
       }
      }
     },
     "4": {
-     "n": 86,
+     "n": 87,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
-     "mae_swell": 0.305,
-     "bias_swell": -0.225,
-     "rmse_swell": 0.398,
+     "mae_swell": 0.306,
+     "bias_swell": -0.227,
+     "rmse_swell": 0.399,
      "mae_period": 0.41,
      "spearman_swell": 0.909,
      "mae_swell_ci95": [
@@ -2786,122 +2787,122 @@
       0.372
      ],
      "bias_swell_ci95": [
-      -0.321,
-      -0.143
+      -0.323,
+      -0.146
      ],
      "binary": {
-      "n": 86,
+      "n": 87,
       "hits": 30,
       "misses": 6,
-      "false_alarms": 12,
+      "false_alarms": 13,
       "correct_negatives": 38,
       "pod": 0.833,
-      "far": 0.286,
-      "p_surfable_given_yes": 0.714,
+      "far": 0.302,
+      "p_surfable_given_yes": 0.698,
       "p_surfable_given_no": 0.136,
-      "base_rate": 0.419,
+      "base_rate": 0.414,
       "p_surfable_given_yes_ci95": [
-       0.562,
-       0.854
+       0.522,
+       0.844
       ]
      },
      "robustness": {
       "period 7 s": {
-       "n": 86,
+       "n": 87,
        "hits": 38,
-       "false_alarms": 11,
+       "false_alarms": 12,
        "pod": 0.844,
-       "far": 0.224,
-       "p_surfable_given_yes": 0.776
+       "far": 0.24,
+       "p_surfable_given_yes": 0.76
       },
       "period 9 s": {
-       "n": 86,
+       "n": 87,
        "hits": 18,
-       "false_alarms": 7,
+       "false_alarms": 8,
        "pod": 0.72,
-       "far": 0.28,
-       "p_surfable_given_yes": 0.72
+       "far": 0.308,
+       "p_surfable_given_yes": 0.692
       },
       "wind 20": {
-       "n": 86,
+       "n": 87,
        "hits": 29,
-       "false_alarms": 12,
+       "false_alarms": 13,
        "pod": 0.829,
-       "far": 0.293,
-       "p_surfable_given_yes": 0.707
+       "far": 0.31,
+       "p_surfable_given_yes": 0.69
       },
       "wind 30": {
-       "n": 86,
+       "n": 87,
        "hits": 31,
-       "false_alarms": 11,
+       "false_alarms": 12,
        "pod": 0.816,
-       "far": 0.262,
-       "p_surfable_given_yes": 0.738
+       "far": 0.279,
+       "p_surfable_given_yes": 0.721
       },
       "height 0.8\u20133.0": {
-       "n": 86,
-       "hits": 46,
+       "n": 87,
+       "hits": 47,
        "false_alarms": 9,
-       "pod": 0.958,
-       "far": 0.164,
-       "p_surfable_given_yes": 0.836
+       "pod": 0.959,
+       "far": 0.161,
+       "p_surfable_given_yes": 0.839
       }
      }
     },
     "5": {
-     "n": 85,
+     "n": 86,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
-     "mae_swell": 0.363,
-     "bias_swell": -0.235,
+     "mae_swell": 0.364,
+     "bias_swell": -0.238,
      "rmse_swell": 0.473,
      "mae_period": 0.7,
-     "spearman_swell": 0.88,
+     "spearman_swell": 0.879,
      "mae_swell_ci95": [
-      0.284,
-      0.453
+      0.285,
+      0.454
      ],
      "bias_swell_ci95": [
-      -0.33,
-      -0.149
+      -0.331,
+      -0.154
      ],
      "binary": {
-      "n": 85,
+      "n": 86,
       "hits": 26,
       "misses": 9,
-      "false_alarms": 14,
+      "false_alarms": 15,
       "correct_negatives": 36,
       "pod": 0.743,
-      "far": 0.35,
-      "p_surfable_given_yes": 0.65,
+      "far": 0.366,
+      "p_surfable_given_yes": 0.634,
       "p_surfable_given_no": 0.2,
-      "base_rate": 0.412,
+      "base_rate": 0.407,
       "p_surfable_given_yes_ci95": [
-       0.458,
-       0.821
+       0.417,
+       0.81
       ]
      },
      "robustness": {
       "period 7 s": {
-       "n": 85,
+       "n": 86,
        "hits": 35,
-       "false_alarms": 16,
+       "false_alarms": 17,
        "pod": 0.795,
-       "far": 0.314,
-       "p_surfable_given_yes": 0.686
+       "far": 0.327,
+       "p_surfable_given_yes": 0.673
       },
       "period 9 s": {
-       "n": 85,
+       "n": 86,
        "hits": 16,
-       "false_alarms": 9,
+       "false_alarms": 10,
        "pod": 0.64,
-       "far": 0.36,
-       "p_surfable_given_yes": 0.64
+       "far": 0.385,
+       "p_surfable_given_yes": 0.615
       },
       "wind 20": {
-       "n": 85,
+       "n": 86,
        "hits": 25,
        "false_alarms": 13,
        "pod": 0.735,
@@ -2909,53 +2910,53 @@
        "p_surfable_given_yes": 0.658
       },
       "wind 30": {
-       "n": 85,
+       "n": 86,
        "hits": 27,
-       "false_alarms": 13,
+       "false_alarms": 14,
        "pod": 0.73,
-       "far": 0.325,
-       "p_surfable_given_yes": 0.675
+       "far": 0.341,
+       "p_surfable_given_yes": 0.659
       },
       "height 0.8\u20133.0": {
-       "n": 85,
-       "hits": 40,
+       "n": 86,
+       "hits": 41,
        "false_alarms": 7,
-       "pod": 0.851,
-       "far": 0.149,
-       "p_surfable_given_yes": 0.851
+       "pod": 0.854,
+       "far": 0.146,
+       "p_surfable_given_yes": 0.854
       }
      }
     },
     "6": {
-     "n": 84,
+     "n": 85,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
-     "mae_swell": 0.406,
-     "bias_swell": -0.286,
-     "rmse_swell": 0.547,
-     "mae_period": 0.77,
-     "spearman_swell": 0.884,
+     "mae_swell": 0.404,
+     "bias_swell": -0.285,
+     "rmse_swell": 0.544,
+     "mae_period": 0.76,
+     "spearman_swell": 0.883,
      "mae_swell_ci95": [
       0.316,
-      0.513
+      0.51
      ],
      "bias_swell_ci95": [
-      -0.373,
-      -0.194
+      -0.37,
+      -0.195
      ],
      "binary": {
-      "n": 84,
+      "n": 85,
       "hits": 28,
       "misses": 6,
       "false_alarms": 11,
-      "correct_negatives": 39,
+      "correct_negatives": 40,
       "pod": 0.824,
       "far": 0.282,
       "p_surfable_given_yes": 0.718,
-      "p_surfable_given_no": 0.133,
-      "base_rate": 0.405,
+      "p_surfable_given_no": 0.13,
+      "base_rate": 0.4,
       "p_surfable_given_yes_ci95": [
        0.462,
        0.889
@@ -2963,7 +2964,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 84,
+       "n": 85,
        "hits": 36,
        "false_alarms": 15,
        "pod": 0.818,
@@ -2971,7 +2972,7 @@
        "p_surfable_given_yes": 0.706
       },
       "period 9 s": {
-       "n": 84,
+       "n": 85,
        "hits": 17,
        "false_alarms": 8,
        "pod": 0.708,
@@ -2979,7 +2980,7 @@
        "p_surfable_given_yes": 0.68
       },
       "wind 20": {
-       "n": 84,
+       "n": 85,
        "hits": 26,
        "false_alarms": 11,
        "pod": 0.788,
@@ -2987,7 +2988,7 @@
        "p_surfable_given_yes": 0.703
       },
       "wind 30": {
-       "n": 84,
+       "n": 85,
        "hits": 29,
        "false_alarms": 10,
        "pod": 0.806,
@@ -2995,12 +2996,12 @@
        "p_surfable_given_yes": 0.744
       },
       "height 0.8\u20133.0": {
-       "n": 84,
-       "hits": 38,
+       "n": 85,
+       "hits": 39,
        "false_alarms": 9,
-       "pod": 0.844,
-       "far": 0.191,
-       "p_surfable_given_yes": 0.809
+       "pod": 0.848,
+       "far": 0.188,
+       "p_surfable_given_yes": 0.812
       }
      }
     }
@@ -3009,35 +3010,35 @@
   "peniche": {
    "ewam": {
     "0": {
-     "n": 89,
+     "n": 90,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.29,
+     "mae_swell": 0.288,
      "bias_swell": 0.197,
-     "rmse_swell": 0.369,
+     "rmse_swell": 0.367,
      "mae_period": 1.83,
      "spearman_swell": 0.929,
      "mae_swell_ci95": [
-      0.24,
-      0.337
+      0.239,
+      0.336
      ],
      "bias_swell_ci95": [
-      0.135,
-      0.263
+      0.136,
+      0.262
      ],
      "binary": {
-      "n": 89,
+      "n": 90,
       "hits": 30,
       "misses": 6,
       "false_alarms": 22,
-      "correct_negatives": 31,
+      "correct_negatives": 32,
       "pod": 0.833,
       "far": 0.423,
       "p_surfable_given_yes": 0.577,
-      "p_surfable_given_no": 0.162,
-      "base_rate": 0.404,
+      "p_surfable_given_no": 0.158,
+      "base_rate": 0.4,
       "p_surfable_given_yes_ci95": [
        0.362,
        0.742
@@ -3045,7 +3046,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 89,
+       "n": 90,
        "hits": 41,
        "false_alarms": 14,
        "pod": 0.854,
@@ -3053,7 +3054,7 @@
        "p_surfable_given_yes": 0.745
       },
       "period 9 s": {
-       "n": 89,
+       "n": 90,
        "hits": 18,
        "false_alarms": 30,
        "pod": 0.857,
@@ -3061,7 +3062,7 @@
        "p_surfable_given_yes": 0.375
       },
       "wind 20": {
-       "n": 89,
+       "n": 90,
        "hits": 28,
        "false_alarms": 20,
        "pod": 0.824,
@@ -3069,7 +3070,7 @@
        "p_surfable_given_yes": 0.583
       },
       "wind 30": {
-       "n": 89,
+       "n": 90,
        "hits": 30,
        "false_alarms": 23,
        "pod": 0.811,
@@ -3077,28 +3078,28 @@
        "p_surfable_given_yes": 0.566
       },
       "height 0.8\u20133.0": {
-       "n": 89,
-       "hits": 44,
+       "n": 90,
+       "hits": 45,
        "false_alarms": 24,
-       "pod": 0.936,
-       "far": 0.353,
-       "p_surfable_given_yes": 0.647
+       "pod": 0.938,
+       "far": 0.348,
+       "p_surfable_given_yes": 0.652
       }
      }
     },
     "1": {
-     "n": 88,
+     "n": 89,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.26,
+     "mae_swell": 0.259,
      "bias_swell": 0.11,
-     "rmse_swell": 0.316,
+     "rmse_swell": 0.314,
      "mae_period": 1.69,
-     "spearman_swell": 0.93,
+     "spearman_swell": 0.931,
      "mae_swell_ci95": [
-      0.219,
+      0.218,
       0.291
      ],
      "bias_swell_ci95": [
@@ -3106,16 +3107,16 @@
       0.188
      ],
      "binary": {
-      "n": 88,
+      "n": 89,
       "hits": 32,
       "misses": 3,
       "false_alarms": 24,
-      "correct_negatives": 29,
+      "correct_negatives": 30,
       "pod": 0.914,
       "far": 0.429,
       "p_surfable_given_yes": 0.571,
-      "p_surfable_given_no": 0.094,
-      "base_rate": 0.398,
+      "p_surfable_given_no": 0.091,
+      "base_rate": 0.393,
       "p_surfable_given_yes_ci95": [
        0.372,
        0.725
@@ -3123,7 +3124,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 88,
+       "n": 89,
        "hits": 42,
        "false_alarms": 18,
        "pod": 0.913,
@@ -3131,7 +3132,7 @@
        "p_surfable_given_yes": 0.7
       },
       "period 9 s": {
-       "n": 88,
+       "n": 89,
        "hits": 21,
        "false_alarms": 32,
        "pod": 0.955,
@@ -3139,7 +3140,7 @@
        "p_surfable_given_yes": 0.396
       },
       "wind 20": {
-       "n": 88,
+       "n": 89,
        "hits": 30,
        "false_alarms": 22,
        "pod": 0.909,
@@ -3147,7 +3148,7 @@
        "p_surfable_given_yes": 0.577
       },
       "wind 30": {
-       "n": 88,
+       "n": 89,
        "hits": 32,
        "false_alarms": 25,
        "pod": 0.889,
@@ -3155,12 +3156,12 @@
        "p_surfable_given_yes": 0.561
       },
       "height 0.8\u20133.0": {
-       "n": 88,
-       "hits": 44,
+       "n": 89,
+       "hits": 45,
        "false_alarms": 24,
        "pod": 0.978,
-       "far": 0.353,
-       "p_surfable_given_yes": 0.647
+       "far": 0.348,
+       "p_surfable_given_yes": 0.652
       }
      }
     },
@@ -3243,35 +3244,35 @@
      }
     },
     "3": {
-     "n": 86,
+     "n": 87,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.307,
-     "bias_swell": -0.136,
-     "rmse_swell": 0.432,
+     "mae_swell": 0.305,
+     "bias_swell": -0.132,
+     "rmse_swell": 0.429,
      "mae_period": 1.57,
-     "spearman_swell": 0.866,
+     "spearman_swell": 0.867,
      "mae_swell_ci95": [
-      0.244,
-      0.391
+      0.241,
+      0.387
      ],
      "bias_swell_ci95": [
-      -0.255,
-      -0.033
+      -0.251,
+      -0.031
      ],
      "binary": {
-      "n": 86,
+      "n": 87,
       "hits": 35,
       "misses": 0,
       "false_alarms": 30,
-      "correct_negatives": 21,
+      "correct_negatives": 22,
       "pod": 1.0,
       "far": 0.462,
       "p_surfable_given_yes": 0.538,
       "p_surfable_given_no": 0.0,
-      "base_rate": 0.407,
+      "base_rate": 0.402,
       "p_surfable_given_yes_ci95": [
        0.365,
        0.688
@@ -3279,7 +3280,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 86,
+       "n": 87,
        "hits": 45,
        "false_alarms": 21,
        "pod": 0.957,
@@ -3287,7 +3288,7 @@
        "p_surfable_given_yes": 0.682
       },
       "period 9 s": {
-       "n": 86,
+       "n": 87,
        "hits": 21,
        "false_alarms": 36,
        "pod": 1.0,
@@ -3295,7 +3296,7 @@
        "p_surfable_given_yes": 0.368
       },
       "wind 20": {
-       "n": 86,
+       "n": 87,
        "hits": 32,
        "false_alarms": 27,
        "pod": 0.97,
@@ -3303,7 +3304,7 @@
        "p_surfable_given_yes": 0.542
       },
       "wind 30": {
-       "n": 86,
+       "n": 87,
        "hits": 36,
        "false_alarms": 32,
        "pod": 1.0,
@@ -3311,47 +3312,47 @@
        "p_surfable_given_yes": 0.529
       },
       "height 0.8\u20133.0": {
-       "n": 86,
-       "hits": 45,
+       "n": 87,
+       "hits": 46,
        "false_alarms": 28,
-       "pod": 0.978,
-       "far": 0.384,
-       "p_surfable_given_yes": 0.616
+       "pod": 0.979,
+       "far": 0.378,
+       "p_surfable_given_yes": 0.622
       }
      }
     }
    },
    "gwam": {
     "0": {
-     "n": 89,
+     "n": 90,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.28,
-     "bias_swell": 0.192,
-     "rmse_swell": 0.352,
+     "mae_swell": 0.278,
+     "bias_swell": 0.191,
+     "rmse_swell": 0.35,
      "mae_period": 1.63,
-     "spearman_swell": 0.937,
+     "spearman_swell": 0.938,
      "mae_swell_ci95": [
-      0.231,
+      0.229,
       0.328
      ],
      "bias_swell_ci95": [
-      0.125,
-      0.258
+      0.124,
+      0.256
      ],
      "binary": {
-      "n": 89,
+      "n": 90,
       "hits": 29,
       "misses": 7,
       "false_alarms": 23,
-      "correct_negatives": 30,
+      "correct_negatives": 31,
       "pod": 0.806,
       "far": 0.442,
       "p_surfable_given_yes": 0.558,
-      "p_surfable_given_no": 0.189,
-      "base_rate": 0.404,
+      "p_surfable_given_no": 0.184,
+      "base_rate": 0.4,
       "p_surfable_given_yes_ci95": [
        0.326,
        0.709
@@ -3359,7 +3360,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 89,
+       "n": 90,
        "hits": 40,
        "false_alarms": 15,
        "pod": 0.833,
@@ -3367,7 +3368,7 @@
        "p_surfable_given_yes": 0.727
       },
       "period 9 s": {
-       "n": 89,
+       "n": 90,
        "hits": 17,
        "false_alarms": 30,
        "pod": 0.81,
@@ -3375,7 +3376,7 @@
        "p_surfable_given_yes": 0.362
       },
       "wind 20": {
-       "n": 89,
+       "n": 90,
        "hits": 27,
        "false_alarms": 20,
        "pod": 0.794,
@@ -3383,7 +3384,7 @@
        "p_surfable_given_yes": 0.574
       },
       "wind 30": {
-       "n": 89,
+       "n": 90,
        "hits": 29,
        "false_alarms": 24,
        "pod": 0.784,
@@ -3391,45 +3392,45 @@
        "p_surfable_given_yes": 0.547
       },
       "height 0.8\u20133.0": {
-       "n": 89,
-       "hits": 45,
+       "n": 90,
+       "hits": 46,
        "false_alarms": 24,
-       "pod": 0.957,
-       "far": 0.348,
-       "p_surfable_given_yes": 0.652
+       "pod": 0.958,
+       "far": 0.343,
+       "p_surfable_given_yes": 0.657
       }
      }
     },
     "1": {
-     "n": 88,
+     "n": 89,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.271,
-     "bias_swell": 0.084,
-     "rmse_swell": 0.377,
+     "mae_swell": 0.268,
+     "bias_swell": 0.083,
+     "rmse_swell": 0.375,
      "mae_period": 1.51,
-     "spearman_swell": 0.909,
+     "spearman_swell": 0.911,
      "mae_swell_ci95": [
-      0.219,
+      0.214,
       0.325
      ],
      "bias_swell_ci95": [
-      -0.003,
-      0.168
+      -0.002,
+      0.167
      ],
      "binary": {
-      "n": 88,
+      "n": 89,
       "hits": 31,
       "misses": 4,
       "false_alarms": 23,
-      "correct_negatives": 30,
+      "correct_negatives": 31,
       "pod": 0.886,
       "far": 0.426,
       "p_surfable_given_yes": 0.574,
-      "p_surfable_given_no": 0.118,
-      "base_rate": 0.398,
+      "p_surfable_given_no": 0.114,
+      "base_rate": 0.393,
       "p_surfable_given_yes_ci95": [
        0.37,
        0.727
@@ -3437,7 +3438,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 88,
+       "n": 89,
        "hits": 41,
        "false_alarms": 17,
        "pod": 0.891,
@@ -3445,7 +3446,7 @@
        "p_surfable_given_yes": 0.707
       },
       "period 9 s": {
-       "n": 88,
+       "n": 89,
        "hits": 21,
        "false_alarms": 29,
        "pod": 0.955,
@@ -3453,7 +3454,7 @@
        "p_surfable_given_yes": 0.42
       },
       "wind 20": {
-       "n": 88,
+       "n": 89,
        "hits": 29,
        "false_alarms": 21,
        "pod": 0.879,
@@ -3461,7 +3462,7 @@
        "p_surfable_given_yes": 0.58
       },
       "wind 30": {
-       "n": 88,
+       "n": 89,
        "hits": 31,
        "false_alarms": 24,
        "pod": 0.861,
@@ -3469,12 +3470,12 @@
        "p_surfable_given_yes": 0.564
       },
       "height 0.8\u20133.0": {
-       "n": 88,
-       "hits": 44,
+       "n": 89,
+       "hits": 45,
        "false_alarms": 24,
        "pod": 0.978,
-       "far": 0.353,
-       "p_surfable_given_yes": 0.647
+       "far": 0.348,
+       "p_surfable_given_yes": 0.652
       }
      }
     },
@@ -3557,35 +3558,35 @@
      }
     },
     "3": {
-     "n": 87,
+     "n": 88,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.225,
-     "bias_swell": 0.034,
-     "rmse_swell": 0.275,
+     "mae_swell": 0.224,
+     "bias_swell": 0.035,
+     "rmse_swell": 0.274,
      "mae_period": 1.4,
-     "spearman_swell": 0.932,
+     "spearman_swell": 0.933,
      "mae_swell_ci95": [
-      0.195,
-      0.256
+      0.192,
+      0.255
      ],
      "bias_swell_ci95": [
-      -0.044,
+      -0.041,
       0.108
      ],
      "binary": {
-      "n": 87,
+      "n": 88,
       "hits": 36,
       "misses": 0,
       "false_alarms": 24,
-      "correct_negatives": 27,
+      "correct_negatives": 28,
       "pod": 1.0,
       "far": 0.4,
       "p_surfable_given_yes": 0.6,
       "p_surfable_given_no": 0.0,
-      "base_rate": 0.414,
+      "base_rate": 0.409,
       "p_surfable_given_yes_ci95": [
        0.41,
        0.766
@@ -3593,7 +3594,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 87,
+       "n": 88,
        "hits": 46,
        "false_alarms": 16,
        "pod": 0.958,
@@ -3601,7 +3602,7 @@
        "p_surfable_given_yes": 0.742
       },
       "period 9 s": {
-       "n": 87,
+       "n": 88,
        "hits": 22,
        "false_alarms": 31,
        "pod": 1.0,
@@ -3609,7 +3610,7 @@
        "p_surfable_given_yes": 0.415
       },
       "wind 20": {
-       "n": 87,
+       "n": 88,
        "hits": 33,
        "false_alarms": 24,
        "pod": 0.971,
@@ -3617,7 +3618,7 @@
        "p_surfable_given_yes": 0.579
       },
       "wind 30": {
-       "n": 87,
+       "n": 88,
        "hits": 37,
        "false_alarms": 25,
        "pod": 1.0,
@@ -3625,28 +3626,28 @@
        "p_surfable_given_yes": 0.597
       },
       "height 0.8\u20133.0": {
-       "n": 87,
-       "hits": 46,
+       "n": 88,
+       "hits": 47,
        "false_alarms": 25,
        "pod": 0.979,
-       "far": 0.352,
-       "p_surfable_given_yes": 0.648
+       "far": 0.347,
+       "p_surfable_given_yes": 0.653
       }
      }
     },
     "4": {
-     "n": 86,
+     "n": 87,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.25,
-     "bias_swell": -0.014,
-     "rmse_swell": 0.313,
+     "mae_swell": 0.247,
+     "bias_swell": -0.013,
+     "rmse_swell": 0.312,
      "mae_period": 1.33,
-     "spearman_swell": 0.922,
+     "spearman_swell": 0.923,
      "mae_swell_ci95": [
-      0.213,
+      0.209,
       0.292
      ],
      "bias_swell_ci95": [
@@ -3654,16 +3655,16 @@
       0.053
      ],
      "binary": {
-      "n": 86,
+      "n": 87,
       "hits": 35,
       "misses": 1,
       "false_alarms": 28,
-      "correct_negatives": 22,
+      "correct_negatives": 23,
       "pod": 0.972,
       "far": 0.444,
       "p_surfable_given_yes": 0.556,
-      "p_surfable_given_no": 0.043,
-      "base_rate": 0.419,
+      "p_surfable_given_no": 0.042,
+      "base_rate": 0.414,
       "p_surfable_given_yes_ci95": [
        0.392,
        0.694
@@ -3671,7 +3672,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 86,
+       "n": 87,
        "hits": 45,
        "false_alarms": 21,
        "pod": 0.957,
@@ -3679,7 +3680,7 @@
        "p_surfable_given_yes": 0.682
       },
       "period 9 s": {
-       "n": 86,
+       "n": 87,
        "hits": 20,
        "false_alarms": 31,
        "pod": 0.952,
@@ -3687,7 +3688,7 @@
        "p_surfable_given_yes": 0.392
       },
       "wind 20": {
-       "n": 86,
+       "n": 87,
        "hits": 32,
        "false_alarms": 25,
        "pod": 0.941,
@@ -3695,7 +3696,7 @@
        "p_surfable_given_yes": 0.561
       },
       "wind 30": {
-       "n": 86,
+       "n": 87,
        "hits": 36,
        "false_alarms": 29,
        "pod": 0.973,
@@ -3703,45 +3704,45 @@
        "p_surfable_given_yes": 0.554
       },
       "height 0.8\u20133.0": {
-       "n": 86,
-       "hits": 46,
+       "n": 87,
+       "hits": 47,
        "false_alarms": 26,
        "pod": 0.979,
-       "far": 0.361,
-       "p_surfable_given_yes": 0.639
+       "far": 0.356,
+       "p_surfable_given_yes": 0.644
       }
      }
     },
     "5": {
-     "n": 85,
+     "n": 86,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.327,
+     "mae_swell": 0.324,
      "bias_swell": -0.076,
-     "rmse_swell": 0.447,
+     "rmse_swell": 0.444,
      "mae_period": 1.29,
      "spearman_swell": 0.863,
      "mae_swell_ci95": [
-      0.247,
-      0.428
+      0.244,
+      0.424
      ],
      "bias_swell_ci95": [
-      -0.204,
+      -0.201,
       0.036
      ],
      "binary": {
-      "n": 85,
+      "n": 86,
       "hits": 33,
       "misses": 2,
       "false_alarms": 32,
-      "correct_negatives": 18,
+      "correct_negatives": 19,
       "pod": 0.943,
       "far": 0.492,
       "p_surfable_given_yes": 0.508,
-      "p_surfable_given_no": 0.1,
-      "base_rate": 0.412,
+      "p_surfable_given_no": 0.095,
+      "base_rate": 0.407,
       "p_surfable_given_yes_ci95": [
        0.317,
        0.672
@@ -3749,7 +3750,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 85,
+       "n": 86,
        "hits": 41,
        "false_alarms": 26,
        "pod": 0.891,
@@ -3757,7 +3758,7 @@
        "p_surfable_given_yes": 0.612
       },
       "period 9 s": {
-       "n": 85,
+       "n": 86,
        "hits": 20,
        "false_alarms": 34,
        "pod": 0.952,
@@ -3765,7 +3766,7 @@
        "p_surfable_given_yes": 0.37
       },
       "wind 20": {
-       "n": 85,
+       "n": 86,
        "hits": 31,
        "false_alarms": 31,
        "pod": 0.939,
@@ -3773,7 +3774,7 @@
        "p_surfable_given_yes": 0.5
       },
       "wind 30": {
-       "n": 85,
+       "n": 86,
        "hits": 34,
        "false_alarms": 31,
        "pod": 0.944,
@@ -3781,45 +3782,45 @@
        "p_surfable_given_yes": 0.523
       },
       "height 0.8\u20133.0": {
-       "n": 85,
-       "hits": 46,
+       "n": 86,
+       "hits": 47,
        "false_alarms": 29,
        "pod": 1.0,
-       "far": 0.387,
-       "p_surfable_given_yes": 0.613
+       "far": 0.382,
+       "p_surfable_given_yes": 0.618
       }
      }
     },
     "6": {
-     "n": 84,
+     "n": 85,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.405,
-     "bias_swell": 0.042,
-     "rmse_swell": 0.551,
-     "mae_period": 1.42,
-     "spearman_swell": 0.779,
+     "mae_swell": 0.403,
+     "bias_swell": 0.044,
+     "rmse_swell": 0.548,
+     "mae_period": 1.41,
+     "spearman_swell": 0.782,
      "mae_swell_ci95": [
-      0.301,
-      0.527
+      0.297,
+      0.523
      ],
      "bias_swell_ci95": [
       -0.049,
-      0.146
+      0.147
      ],
      "binary": {
-      "n": 84,
+      "n": 85,
       "hits": 32,
       "misses": 3,
       "false_alarms": 29,
-      "correct_negatives": 20,
+      "correct_negatives": 21,
       "pod": 0.914,
       "far": 0.475,
       "p_surfable_given_yes": 0.525,
-      "p_surfable_given_no": 0.13,
-      "base_rate": 0.417,
+      "p_surfable_given_no": 0.125,
+      "base_rate": 0.412,
       "p_surfable_given_yes_ci95": [
        0.333,
        0.687
@@ -3827,7 +3828,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 84,
+       "n": 85,
        "hits": 43,
        "false_alarms": 24,
        "pod": 0.935,
@@ -3835,7 +3836,7 @@
        "p_surfable_given_yes": 0.642
       },
       "period 9 s": {
-       "n": 84,
+       "n": 85,
        "hits": 19,
        "false_alarms": 33,
        "pod": 0.95,
@@ -3843,7 +3844,7 @@
        "p_surfable_given_yes": 0.365
       },
       "wind 20": {
-       "n": 84,
+       "n": 85,
        "hits": 31,
        "false_alarms": 29,
        "pod": 0.939,
@@ -3851,7 +3852,7 @@
        "p_surfable_given_yes": 0.517
       },
       "wind 30": {
-       "n": 84,
+       "n": 85,
        "hits": 33,
        "false_alarms": 28,
        "pod": 0.917,
@@ -3859,47 +3860,47 @@
        "p_surfable_given_yes": 0.541
       },
       "height 0.8\u20133.0": {
-       "n": 84,
-       "hits": 43,
+       "n": 85,
+       "hits": 44,
        "false_alarms": 23,
-       "pod": 0.956,
-       "far": 0.348,
-       "p_surfable_given_yes": 0.652
+       "pod": 0.957,
+       "far": 0.343,
+       "p_surfable_given_yes": 0.657
       }
      }
     }
    },
    "meteofrance_wave": {
     "0": {
-     "n": 89,
+     "n": 90,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
      "mae_swell": 0.106,
-     "bias_swell": -0.045,
+     "bias_swell": -0.046,
      "rmse_swell": 0.138,
      "mae_period": 0.25,
      "spearman_swell": 0.98,
      "mae_swell_ci95": [
-      0.086,
+      0.087,
       0.126
      ],
      "bias_swell_ci95": [
       -0.068,
-      -0.026
+      -0.027
      ],
      "binary": {
-      "n": 89,
+      "n": 90,
       "hits": 33,
       "misses": 3,
       "false_alarms": 3,
-      "correct_negatives": 50,
+      "correct_negatives": 51,
       "pod": 0.917,
       "far": 0.083,
       "p_surfable_given_yes": 0.917,
-      "p_surfable_given_no": 0.057,
-      "base_rate": 0.404,
+      "p_surfable_given_no": 0.056,
+      "base_rate": 0.4,
       "p_surfable_given_yes_ci95": [
        0.824,
        1.0
@@ -3907,7 +3908,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 89,
+       "n": 90,
        "hits": 43,
        "false_alarms": 3,
        "pod": 0.896,
@@ -3915,7 +3916,7 @@
        "p_surfable_given_yes": 0.935
       },
       "period 9 s": {
-       "n": 89,
+       "n": 90,
        "hits": 19,
        "false_alarms": 6,
        "pod": 0.905,
@@ -3923,7 +3924,7 @@
        "p_surfable_given_yes": 0.76
       },
       "wind 20": {
-       "n": 89,
+       "n": 90,
        "hits": 31,
        "false_alarms": 3,
        "pod": 0.912,
@@ -3931,7 +3932,7 @@
        "p_surfable_given_yes": 0.912
       },
       "wind 30": {
-       "n": 89,
+       "n": 90,
        "hits": 33,
        "false_alarms": 3,
        "pod": 0.892,
@@ -3939,8 +3940,8 @@
        "p_surfable_given_yes": 0.917
       },
       "height 0.8\u20133.0": {
-       "n": 89,
-       "hits": 46,
+       "n": 90,
+       "hits": 47,
        "false_alarms": 1,
        "pod": 0.979,
        "far": 0.021,
@@ -3949,35 +3950,35 @@
      }
     },
     "1": {
-     "n": 88,
+     "n": 89,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
-     "mae_swell": 0.166,
+     "mae_swell": 0.164,
      "bias_swell": -0.078,
-     "rmse_swell": 0.197,
+     "rmse_swell": 0.196,
      "mae_period": 0.34,
      "spearman_swell": 0.969,
      "mae_swell_ci95": [
-      0.139,
-      0.194
+      0.137,
+      0.192
      ],
      "bias_swell_ci95": [
-      -0.118,
+      -0.117,
       -0.043
      ],
      "binary": {
-      "n": 88,
+      "n": 89,
       "hits": 31,
       "misses": 4,
       "false_alarms": 4,
-      "correct_negatives": 49,
+      "correct_negatives": 50,
       "pod": 0.886,
       "far": 0.114,
       "p_surfable_given_yes": 0.886,
-      "p_surfable_given_no": 0.075,
-      "base_rate": 0.398,
+      "p_surfable_given_no": 0.074,
+      "base_rate": 0.393,
       "p_surfable_given_yes_ci95": [
        0.784,
        1.0
@@ -3985,7 +3986,7 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 88,
+       "n": 89,
        "hits": 40,
        "false_alarms": 6,
        "pod": 0.87,
@@ -3993,7 +3994,7 @@
        "p_surfable_given_yes": 0.87
       },
       "period 9 s": {
-       "n": 88,
+       "n": 89,
        "hits": 19,
        "false_alarms": 5,
        "pod": 0.864,
@@ -4001,7 +4002,7 @@
        "p_surfable_given_yes": 0.792
       },
       "wind 20": {
-       "n": 88,
+       "n": 89,
        "hits": 28,
        "false_alarms": 5,
        "pod": 0.848,
@@ -4009,7 +4010,7 @@
        "p_surfable_given_yes": 0.848
       },
       "wind 30": {
-       "n": 88,
+       "n": 89,
        "hits": 31,
        "false_alarms": 4,
        "pod": 0.861,
@@ -4017,12 +4018,12 @@
        "p_surfable_given_yes": 0.886
       },
       "height 0.8\u20133.0": {
-       "n": 88,
-       "hits": 41,
+       "n": 89,
+       "hits": 42,
        "false_alarms": 2,
-       "pod": 0.911,
-       "far": 0.047,
-       "p_surfable_given_yes": 0.953
+       "pod": 0.913,
+       "far": 0.045,
+       "p_surfable_given_yes": 0.955
       }
      }
     },
@@ -4105,137 +4106,137 @@
      }
     },
     "3": {
-     "n": 87,
+     "n": 88,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
      "mae_swell": 0.224,
-     "bias_swell": -0.135,
+     "bias_swell": -0.136,
      "rmse_swell": 0.279,
      "mae_period": 0.5,
-     "spearman_swell": 0.952,
+     "spearman_swell": 0.953,
      "mae_swell_ci95": [
-      0.182,
+      0.184,
       0.262
      ],
      "bias_swell_ci95": [
-      -0.206,
-      -0.072
+      -0.207,
+      -0.074
      ],
      "binary": {
-      "n": 87,
+      "n": 88,
       "hits": 31,
       "misses": 5,
-      "false_alarms": 10,
+      "false_alarms": 11,
       "correct_negatives": 41,
       "pod": 0.861,
-      "far": 0.244,
-      "p_surfable_given_yes": 0.756,
+      "far": 0.262,
+      "p_surfable_given_yes": 0.738,
       "p_surfable_given_no": 0.109,
-      "base_rate": 0.414,
+      "base_rate": 0.409,
       "p_surfable_given_yes_ci95": [
-       0.593,
-       0.878
+       0.545,
+       0.868
       ]
      },
      "robustness": {
       "period 7 s": {
-       "n": 87,
+       "n": 88,
        "hits": 42,
-       "false_alarms": 11,
+       "false_alarms": 12,
        "pod": 0.875,
-       "far": 0.208,
-       "p_surfable_given_yes": 0.792
+       "far": 0.222,
+       "p_surfable_given_yes": 0.778
       },
       "period 9 s": {
-       "n": 87,
+       "n": 88,
        "hits": 19,
-       "false_alarms": 8,
+       "false_alarms": 9,
        "pod": 0.864,
-       "far": 0.296,
-       "p_surfable_given_yes": 0.704
+       "far": 0.321,
+       "p_surfable_given_yes": 0.679
       },
       "wind 20": {
-       "n": 87,
+       "n": 88,
        "hits": 28,
-       "false_alarms": 11,
+       "false_alarms": 12,
        "pod": 0.824,
-       "far": 0.282,
-       "p_surfable_given_yes": 0.718
+       "far": 0.3,
+       "p_surfable_given_yes": 0.7
       },
       "wind 30": {
-       "n": 87,
+       "n": 88,
        "hits": 32,
-       "false_alarms": 9,
+       "false_alarms": 10,
        "pod": 0.865,
-       "far": 0.22,
-       "p_surfable_given_yes": 0.78
+       "far": 0.238,
+       "p_surfable_given_yes": 0.762
       },
       "height 0.8\u20133.0": {
-       "n": 87,
-       "hits": 42,
+       "n": 88,
+       "hits": 43,
        "false_alarms": 7,
-       "pod": 0.894,
-       "far": 0.143,
-       "p_surfable_given_yes": 0.857
+       "pod": 0.896,
+       "far": 0.14,
+       "p_surfable_given_yes": 0.86
       }
      }
     },
     "4": {
-     "n": 86,
+     "n": 87,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
      "mae_swell": 0.282,
-     "bias_swell": -0.204,
-     "rmse_swell": 0.372,
-     "mae_period": 0.49,
-     "spearman_swell": 0.909,
+     "bias_swell": -0.205,
+     "rmse_swell": 0.371,
+     "mae_period": 0.48,
+     "spearman_swell": 0.91,
      "mae_swell_ci95": [
       0.228,
-      0.345
+      0.343
      ],
      "bias_swell_ci95": [
-      -0.283,
-      -0.131
+      -0.284,
+      -0.132
      ],
      "binary": {
-      "n": 86,
+      "n": 87,
       "hits": 32,
       "misses": 4,
-      "false_alarms": 11,
+      "false_alarms": 12,
       "correct_negatives": 39,
       "pod": 0.889,
-      "far": 0.256,
-      "p_surfable_given_yes": 0.744,
+      "far": 0.273,
+      "p_surfable_given_yes": 0.727,
       "p_surfable_given_no": 0.093,
-      "base_rate": 0.419,
+      "base_rate": 0.414,
       "p_surfable_given_yes_ci95": [
-       0.581,
-       0.855
+       0.541,
+       0.852
       ]
      },
      "robustness": {
       "period 7 s": {
-       "n": 86,
+       "n": 87,
        "hits": 42,
-       "false_alarms": 9,
+       "false_alarms": 10,
        "pod": 0.894,
-       "far": 0.176,
-       "p_surfable_given_yes": 0.824
+       "far": 0.192,
+       "p_surfable_given_yes": 0.808
       },
       "period 9 s": {
-       "n": 86,
+       "n": 87,
        "hits": 16,
-       "false_alarms": 5,
+       "false_alarms": 6,
        "pod": 0.762,
-       "far": 0.238,
-       "p_surfable_given_yes": 0.762
+       "far": 0.273,
+       "p_surfable_given_yes": 0.727
       },
       "wind 20": {
-       "n": 86,
+       "n": 87,
        "hits": 29,
        "false_alarms": 10,
        "pod": 0.853,
@@ -4243,56 +4244,134 @@
        "p_surfable_given_yes": 0.744
       },
       "wind 30": {
-       "n": 86,
+       "n": 87,
        "hits": 33,
-       "false_alarms": 10,
+       "false_alarms": 11,
        "pod": 0.892,
-       "far": 0.233,
-       "p_surfable_given_yes": 0.767
+       "far": 0.25,
+       "p_surfable_given_yes": 0.75
       },
       "height 0.8\u20133.0": {
-       "n": 86,
-       "hits": 43,
+       "n": 87,
+       "hits": 44,
        "false_alarms": 10,
-       "pod": 0.915,
-       "far": 0.189,
-       "p_surfable_given_yes": 0.811
+       "pod": 0.917,
+       "far": 0.185,
+       "p_surfable_given_yes": 0.815
       }
      }
     },
     "5": {
+     "n": 86,
+     "weeks": 14,
+     "descriptive": false,
+     "readable": true,
+     "self_verification": true,
+     "mae_swell": 0.348,
+     "bias_swell": -0.236,
+     "rmse_swell": 0.454,
+     "mae_period": 0.7,
+     "spearman_swell": 0.875,
+     "mae_swell_ci95": [
+      0.28,
+      0.429
+     ],
+     "bias_swell_ci95": [
+      -0.331,
+      -0.157
+     ],
+     "binary": {
+      "n": 86,
+      "hits": 28,
+      "misses": 7,
+      "false_alarms": 13,
+      "correct_negatives": 38,
+      "pod": 0.8,
+      "far": 0.317,
+      "p_surfable_given_yes": 0.683,
+      "p_surfable_given_no": 0.156,
+      "base_rate": 0.407,
+      "p_surfable_given_yes_ci95": [
+       0.467,
+       0.86
+      ]
+     },
+     "robustness": {
+      "period 7 s": {
+       "n": 86,
+       "hits": 38,
+       "false_alarms": 16,
+       "pod": 0.826,
+       "far": 0.296,
+       "p_surfable_given_yes": 0.704
+      },
+      "period 9 s": {
+       "n": 86,
+       "hits": 15,
+       "false_alarms": 10,
+       "pod": 0.714,
+       "far": 0.4,
+       "p_surfable_given_yes": 0.6
+      },
+      "wind 20": {
+       "n": 86,
+       "hits": 26,
+       "false_alarms": 13,
+       "pod": 0.788,
+       "far": 0.333,
+       "p_surfable_given_yes": 0.667
+      },
+      "wind 30": {
+       "n": 86,
+       "hits": 29,
+       "false_alarms": 12,
+       "pod": 0.806,
+       "far": 0.293,
+       "p_surfable_given_yes": 0.707
+      },
+      "height 0.8\u20133.0": {
+       "n": 86,
+       "hits": 40,
+       "false_alarms": 9,
+       "pod": 0.851,
+       "far": 0.184,
+       "p_surfable_given_yes": 0.816
+      }
+     }
+    },
+    "6": {
      "n": 85,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
-     "mae_swell": 0.346,
-     "bias_swell": -0.233,
-     "rmse_swell": 0.453,
-     "mae_period": 0.7,
-     "spearman_swell": 0.876,
+     "mae_swell": 0.378,
+     "bias_swell": -0.27,
+     "rmse_swell": 0.5,
+     "mae_period": 0.75,
+     "spearman_swell": 0.9,
      "mae_swell_ci95": [
-      0.275,
-      0.428
+      0.303,
+      0.464
      ],
      "bias_swell_ci95": [
-      -0.327,
-      -0.153
+      -0.348,
+      -0.182
      ],
      "binary": {
       "n": 85,
-      "hits": 28,
-      "misses": 7,
-      "false_alarms": 12,
-      "correct_negatives": 38,
-      "pod": 0.8,
-      "far": 0.3,
-      "p_surfable_given_yes": 0.7,
-      "p_surfable_given_no": 0.156,
+      "hits": 30,
+      "misses": 5,
+      "false_alarms": 11,
+      "correct_negatives": 39,
+      "pod": 0.857,
+      "far": 0.268,
+      "p_surfable_given_yes": 0.732,
+      "p_surfable_given_no": 0.114,
       "base_rate": 0.412,
       "p_surfable_given_yes_ci95": [
-       0.5,
-       0.867
+       0.492,
+       0.905
       ]
      },
      "robustness": {
@@ -4306,113 +4385,35 @@
       },
       "period 9 s": {
        "n": 85,
-       "hits": 15,
-       "false_alarms": 9,
-       "pod": 0.714,
-       "far": 0.375,
-       "p_surfable_given_yes": 0.625
-      },
-      "wind 20": {
-       "n": 85,
-       "hits": 26,
-       "false_alarms": 13,
-       "pod": 0.788,
+       "hits": 16,
+       "false_alarms": 8,
+       "pod": 0.8,
        "far": 0.333,
        "p_surfable_given_yes": 0.667
       },
-      "wind 30": {
-       "n": 85,
-       "hits": 29,
-       "false_alarms": 11,
-       "pod": 0.806,
-       "far": 0.275,
-       "p_surfable_given_yes": 0.725
-      },
-      "height 0.8\u20133.0": {
-       "n": 85,
-       "hits": 39,
-       "false_alarms": 9,
-       "pod": 0.848,
-       "far": 0.188,
-       "p_surfable_given_yes": 0.812
-      }
-     }
-    },
-    "6": {
-     "n": 84,
-     "weeks": 14,
-     "descriptive": false,
-     "readable": true,
-     "self_verification": true,
-     "mae_swell": 0.379,
-     "bias_swell": -0.27,
-     "rmse_swell": 0.502,
-     "mae_period": 0.76,
-     "spearman_swell": 0.9,
-     "mae_swell_ci95": [
-      0.303,
-      0.465
-     ],
-     "bias_swell_ci95": [
-      -0.35,
-      -0.181
-     ],
-     "binary": {
-      "n": 84,
-      "hits": 30,
-      "misses": 5,
-      "false_alarms": 10,
-      "correct_negatives": 39,
-      "pod": 0.857,
-      "far": 0.25,
-      "p_surfable_given_yes": 0.75,
-      "p_surfable_given_no": 0.114,
-      "base_rate": 0.417,
-      "p_surfable_given_yes_ci95": [
-       0.512,
-       0.907
-      ]
-     },
-     "robustness": {
-      "period 7 s": {
-       "n": 84,
-       "hits": 38,
-       "false_alarms": 14,
-       "pod": 0.826,
-       "far": 0.269,
-       "p_surfable_given_yes": 0.731
-      },
-      "period 9 s": {
-       "n": 84,
-       "hits": 16,
-       "false_alarms": 7,
-       "pod": 0.8,
-       "far": 0.304,
-       "p_surfable_given_yes": 0.696
-      },
       "wind 20": {
-       "n": 84,
+       "n": 85,
        "hits": 28,
-       "false_alarms": 11,
+       "false_alarms": 12,
        "pod": 0.848,
-       "far": 0.282,
-       "p_surfable_given_yes": 0.718
+       "far": 0.3,
+       "p_surfable_given_yes": 0.7
       },
       "wind 30": {
-       "n": 84,
+       "n": 85,
        "hits": 31,
-       "false_alarms": 9,
+       "false_alarms": 10,
        "pod": 0.861,
-       "far": 0.225,
-       "p_surfable_given_yes": 0.775
+       "far": 0.244,
+       "p_surfable_given_yes": 0.756
       },
       "height 0.8\u20133.0": {
-       "n": 84,
-       "hits": 39,
+       "n": 85,
+       "hits": 40,
        "false_alarms": 9,
-       "pod": 0.867,
-       "far": 0.188,
-       "p_surfable_given_yes": 0.812
+       "pod": 0.87,
+       "far": 0.184,
+       "p_surfable_given_yes": 0.816
       }
      }
     }
@@ -4421,48 +4422,126 @@
   "sagres": {
    "ewam": {
     "0": {
-     "n": 89,
+     "n": 90,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.427,
-     "bias_swell": -0.339,
-     "rmse_swell": 0.577,
-     "mae_period": 1.03,
-     "spearman_swell": 0.826,
+     "mae_swell": 0.423,
+     "bias_swell": -0.335,
+     "rmse_swell": 0.573,
+     "mae_period": 1.02,
+     "spearman_swell": 0.829,
      "mae_swell_ci95": [
-      0.317,
-      0.551
+      0.312,
+      0.544
      ],
      "bias_swell_ci95": [
-      -0.498,
+      -0.492,
       -0.194
      ],
      "binary": {
-      "n": 89,
-      "hits": 36,
+      "n": 90,
+      "hits": 37,
       "misses": 5,
       "false_alarms": 21,
       "correct_negatives": 27,
-      "pod": 0.878,
-      "far": 0.368,
-      "p_surfable_given_yes": 0.632,
+      "pod": 0.881,
+      "far": 0.362,
+      "p_surfable_given_yes": 0.638,
       "p_surfable_given_no": 0.156,
-      "base_rate": 0.461,
+      "base_rate": 0.467,
       "p_surfable_given_yes_ci95": [
-       0.462,
+       0.466,
        0.8
       ]
      },
      "robustness": {
       "period 7 s": {
-       "n": 89,
-       "hits": 50,
+       "n": 90,
+       "hits": 51,
        "false_alarms": 16,
-       "pod": 0.926,
-       "far": 0.242,
-       "p_surfable_given_yes": 0.758
+       "pod": 0.927,
+       "far": 0.239,
+       "p_surfable_given_yes": 0.761
+      },
+      "period 9 s": {
+       "n": 90,
+       "hits": 27,
+       "false_alarms": 16,
+       "pod": 0.818,
+       "far": 0.372,
+       "p_surfable_given_yes": 0.628
+      },
+      "wind 20": {
+       "n": 90,
+       "hits": 37,
+       "false_alarms": 20,
+       "pod": 0.902,
+       "far": 0.351,
+       "p_surfable_given_yes": 0.649
+      },
+      "wind 30": {
+       "n": 90,
+       "hits": 38,
+       "false_alarms": 22,
+       "pod": 0.884,
+       "far": 0.367,
+       "p_surfable_given_yes": 0.633
+      },
+      "height 0.8\u20133.0": {
+       "n": 90,
+       "hits": 48,
+       "false_alarms": 19,
+       "pod": 0.923,
+       "far": 0.284,
+       "p_surfable_given_yes": 0.716
+      }
+     }
+    },
+    "1": {
+     "n": 89,
+     "weeks": 14,
+     "descriptive": false,
+     "readable": true,
+     "self_verification": false,
+     "mae_swell": 0.455,
+     "bias_swell": -0.366,
+     "rmse_swell": 0.612,
+     "mae_period": 0.88,
+     "spearman_swell": 0.844,
+     "mae_swell_ci95": [
+      0.331,
+      0.594
+     ],
+     "bias_swell_ci95": [
+      -0.546,
+      -0.203
+     ],
+     "binary": {
+      "n": 89,
+      "hits": 35,
+      "misses": 4,
+      "false_alarms": 22,
+      "correct_negatives": 28,
+      "pod": 0.897,
+      "far": 0.386,
+      "p_surfable_given_yes": 0.614,
+      "p_surfable_given_no": 0.125,
+      "base_rate": 0.438,
+      "p_surfable_given_yes_ci95": [
+       0.407,
+       0.786
+      ]
+     },
+     "robustness": {
+      "period 7 s": {
+       "n": 89,
+       "hits": 48,
+       "false_alarms": 17,
+       "pod": 0.923,
+       "far": 0.262,
+       "p_surfable_given_yes": 0.738
       },
       "period 9 s": {
        "n": 89,
@@ -4474,105 +4553,27 @@
       },
       "wind 20": {
        "n": 89,
-       "hits": 36,
-       "false_alarms": 20,
-       "pod": 0.9,
-       "far": 0.357,
-       "p_surfable_given_yes": 0.643
-      },
-      "wind 30": {
-       "n": 89,
-       "hits": 37,
-       "false_alarms": 22,
-       "pod": 0.881,
-       "far": 0.373,
-       "p_surfable_given_yes": 0.627
-      },
-      "height 0.8\u20133.0": {
-       "n": 89,
-       "hits": 47,
-       "false_alarms": 19,
-       "pod": 0.922,
-       "far": 0.288,
-       "p_surfable_given_yes": 0.712
-      }
-     }
-    },
-    "1": {
-     "n": 88,
-     "weeks": 14,
-     "descriptive": false,
-     "readable": true,
-     "self_verification": false,
-     "mae_swell": 0.459,
-     "bias_swell": -0.369,
-     "rmse_swell": 0.615,
-     "mae_period": 0.89,
-     "spearman_swell": 0.843,
-     "mae_swell_ci95": [
-      0.332,
-      0.595
-     ],
-     "bias_swell_ci95": [
-      -0.553,
-      -0.206
-     ],
-     "binary": {
-      "n": 88,
-      "hits": 34,
-      "misses": 4,
-      "false_alarms": 22,
-      "correct_negatives": 28,
-      "pod": 0.895,
-      "far": 0.393,
-      "p_surfable_given_yes": 0.607,
-      "p_surfable_given_no": 0.125,
-      "base_rate": 0.432,
-      "p_surfable_given_yes_ci95": [
-       0.396,
-       0.78
-      ]
-     },
-     "robustness": {
-      "period 7 s": {
-       "n": 88,
-       "hits": 47,
-       "false_alarms": 17,
-       "pod": 0.922,
-       "far": 0.266,
-       "p_surfable_given_yes": 0.734
-      },
-      "period 9 s": {
-       "n": 88,
-       "hits": 25,
-       "false_alarms": 16,
-       "pod": 0.806,
-       "far": 0.39,
-       "p_surfable_given_yes": 0.61
-      },
-      "wind 20": {
-       "n": 88,
-       "hits": 34,
-       "false_alarms": 20,
-       "pod": 0.919,
-       "far": 0.37,
-       "p_surfable_given_yes": 0.63
-      },
-      "wind 30": {
-       "n": 88,
        "hits": 35,
+       "false_alarms": 20,
+       "pod": 0.921,
+       "far": 0.364,
+       "p_surfable_given_yes": 0.636
+      },
+      "wind 30": {
+       "n": 89,
+       "hits": 36,
        "false_alarms": 22,
-       "pod": 0.897,
-       "far": 0.386,
-       "p_surfable_given_yes": 0.614
+       "pod": 0.9,
+       "far": 0.379,
+       "p_surfable_given_yes": 0.621
       },
       "height 0.8\u20133.0": {
-       "n": 88,
-       "hits": 45,
+       "n": 89,
+       "hits": 46,
        "false_alarms": 20,
-       "pod": 0.918,
-       "far": 0.308,
-       "p_surfable_given_yes": 0.692
+       "pod": 0.92,
+       "far": 0.303,
+       "p_surfable_given_yes": 0.697
       }
      }
     },
@@ -4655,115 +4656,115 @@
      }
     },
     "3": {
-     "n": 86,
+     "n": 87,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.587,
-     "bias_swell": -0.55,
-     "rmse_swell": 0.757,
-     "mae_period": 0.83,
-     "spearman_swell": 0.75,
+     "mae_swell": 0.583,
+     "bias_swell": -0.547,
+     "rmse_swell": 0.754,
+     "mae_period": 0.82,
+     "spearman_swell": 0.755,
      "mae_swell_ci95": [
-      0.439,
-      0.763
+      0.438,
+      0.758
      ],
      "bias_swell_ci95": [
-      -0.73,
+      -0.728,
       -0.388
      ],
      "binary": {
-      "n": 86,
-      "hits": 34,
+      "n": 87,
+      "hits": 35,
       "misses": 5,
       "false_alarms": 20,
       "correct_negatives": 27,
-      "pod": 0.872,
-      "far": 0.37,
-      "p_surfable_given_yes": 0.63,
+      "pod": 0.875,
+      "far": 0.364,
+      "p_surfable_given_yes": 0.636,
       "p_surfable_given_no": 0.156,
-      "base_rate": 0.453,
+      "base_rate": 0.46,
       "p_surfable_given_yes_ci95": [
-       0.45,
+       0.455,
        0.809
       ]
      },
      "robustness": {
       "period 7 s": {
-       "n": 86,
-       "hits": 42,
+       "n": 87,
+       "hits": 43,
        "false_alarms": 18,
-       "pod": 0.792,
-       "far": 0.3,
-       "p_surfable_given_yes": 0.7
+       "pod": 0.796,
+       "far": 0.295,
+       "p_surfable_given_yes": 0.705
       },
       "period 9 s": {
-       "n": 86,
-       "hits": 23,
+       "n": 87,
+       "hits": 24,
        "false_alarms": 15,
-       "pod": 0.742,
-       "far": 0.395,
-       "p_surfable_given_yes": 0.605
+       "pod": 0.75,
+       "far": 0.385,
+       "p_surfable_given_yes": 0.615
       },
       "wind 20": {
-       "n": 86,
-       "hits": 33,
+       "n": 87,
+       "hits": 34,
        "false_alarms": 17,
-       "pod": 0.868,
-       "far": 0.34,
-       "p_surfable_given_yes": 0.66
+       "pod": 0.872,
+       "far": 0.333,
+       "p_surfable_given_yes": 0.667
       },
       "wind 30": {
-       "n": 86,
-       "hits": 35,
+       "n": 87,
+       "hits": 36,
        "false_alarms": 20,
-       "pod": 0.875,
-       "far": 0.364,
-       "p_surfable_given_yes": 0.636
+       "pod": 0.878,
+       "far": 0.357,
+       "p_surfable_given_yes": 0.643
       },
       "height 0.8\u20133.0": {
-       "n": 86,
-       "hits": 47,
+       "n": 87,
+       "hits": 48,
        "false_alarms": 18,
-       "pod": 0.959,
-       "far": 0.277,
-       "p_surfable_given_yes": 0.723
+       "pod": 0.96,
+       "far": 0.273,
+       "p_surfable_given_yes": 0.727
       }
      }
     }
    },
    "gwam": {
     "0": {
-     "n": 89,
+     "n": 90,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.271,
-     "bias_swell": 0.027,
-     "rmse_swell": 0.345,
-     "mae_period": 1.08,
-     "spearman_swell": 0.921,
+     "mae_swell": 0.269,
+     "bias_swell": 0.028,
+     "rmse_swell": 0.343,
+     "mae_period": 1.07,
+     "spearman_swell": 0.922,
      "mae_swell_ci95": [
-      0.21,
-      0.336
+      0.209,
+      0.333
      ],
      "bias_swell_ci95": [
-      -0.077,
+      -0.075,
       0.12
      ],
      "binary": {
-      "n": 89,
+      "n": 90,
       "hits": 41,
-      "misses": 0,
+      "misses": 1,
       "false_alarms": 23,
       "correct_negatives": 25,
-      "pod": 1.0,
+      "pod": 0.976,
       "far": 0.359,
       "p_surfable_given_yes": 0.641,
-      "p_surfable_given_no": 0.0,
-      "base_rate": 0.461,
+      "p_surfable_given_no": 0.038,
+      "base_rate": 0.467,
       "p_surfable_given_yes_ci95": [
        0.472,
        0.762
@@ -4771,77 +4772,77 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 89,
+       "n": 90,
        "hits": 54,
        "false_alarms": 15,
-       "pod": 1.0,
+       "pod": 0.982,
        "far": 0.217,
        "p_surfable_given_yes": 0.783
       },
       "period 9 s": {
-       "n": 89,
+       "n": 90,
        "hits": 31,
        "false_alarms": 16,
-       "pod": 0.969,
+       "pod": 0.939,
        "far": 0.34,
        "p_surfable_given_yes": 0.66
       },
       "wind 20": {
-       "n": 89,
+       "n": 90,
        "hits": 40,
        "false_alarms": 21,
-       "pod": 1.0,
+       "pod": 0.976,
        "far": 0.344,
        "p_surfable_given_yes": 0.656
       },
       "wind 30": {
-       "n": 89,
+       "n": 90,
        "hits": 42,
        "false_alarms": 24,
-       "pod": 1.0,
+       "pod": 0.977,
        "far": 0.364,
        "p_surfable_given_yes": 0.636
       },
       "height 0.8\u20133.0": {
-       "n": 89,
-       "hits": 50,
+       "n": 90,
+       "hits": 51,
        "false_alarms": 23,
-       "pod": 0.98,
-       "far": 0.315,
-       "p_surfable_given_yes": 0.685
+       "pod": 0.981,
+       "far": 0.311,
+       "p_surfable_given_yes": 0.689
       }
      }
     },
     "1": {
-     "n": 88,
+     "n": 89,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.276,
-     "bias_swell": -0.025,
-     "rmse_swell": 0.362,
-     "mae_period": 0.96,
+     "mae_swell": 0.275,
+     "bias_swell": -0.023,
+     "rmse_swell": 0.36,
+     "mae_period": 0.95,
      "spearman_swell": 0.933,
      "mae_swell_ci95": [
       0.219,
-      0.344
+      0.343
      ],
      "bias_swell_ci95": [
-      -0.155,
+      -0.148,
       0.082
      ],
      "binary": {
-      "n": 88,
+      "n": 89,
       "hits": 38,
-      "misses": 0,
+      "misses": 1,
       "false_alarms": 31,
       "correct_negatives": 19,
-      "pod": 1.0,
+      "pod": 0.974,
       "far": 0.449,
       "p_surfable_given_yes": 0.551,
-      "p_surfable_given_no": 0.0,
-      "base_rate": 0.432,
+      "p_surfable_given_no": 0.05,
+      "base_rate": 0.438,
       "p_surfable_given_yes_ci95": [
        0.375,
        0.675
@@ -4849,44 +4850,44 @@
      },
      "robustness": {
       "period 7 s": {
-       "n": 88,
+       "n": 89,
        "hits": 51,
        "false_alarms": 21,
-       "pod": 1.0,
+       "pod": 0.981,
        "far": 0.292,
        "p_surfable_given_yes": 0.708
       },
       "period 9 s": {
-       "n": 88,
+       "n": 89,
        "hits": 30,
        "false_alarms": 20,
-       "pod": 0.968,
+       "pod": 0.938,
        "far": 0.4,
        "p_surfable_given_yes": 0.6
       },
       "wind 20": {
-       "n": 88,
+       "n": 89,
        "hits": 37,
        "false_alarms": 28,
-       "pod": 1.0,
+       "pod": 0.974,
        "far": 0.431,
        "p_surfable_given_yes": 0.569
       },
       "wind 30": {
-       "n": 88,
+       "n": 89,
        "hits": 39,
        "false_alarms": 31,
-       "pod": 1.0,
+       "pod": 0.975,
        "far": 0.443,
        "p_surfable_given_yes": 0.557
       },
       "height 0.8\u20133.0": {
-       "n": 88,
-       "hits": 49,
+       "n": 89,
+       "hits": 50,
        "false_alarms": 26,
        "pod": 1.0,
-       "far": 0.347,
-       "p_surfable_given_yes": 0.653
+       "far": 0.342,
+       "p_surfable_given_yes": 0.658
       }
      }
     },
@@ -4969,472 +4970,472 @@
      }
     },
     "3": {
+     "n": 88,
+     "weeks": 14,
+     "descriptive": false,
+     "readable": true,
+     "self_verification": false,
+     "mae_swell": 0.292,
+     "bias_swell": -0.112,
+     "rmse_swell": 0.396,
+     "mae_period": 0.82,
+     "spearman_swell": 0.881,
+     "mae_swell_ci95": [
+      0.216,
+      0.388
+     ],
+     "bias_swell_ci95": [
+      -0.236,
+      0.003
+     ],
+     "binary": {
+      "n": 88,
+      "hits": 41,
+      "misses": 0,
+      "false_alarms": 28,
+      "correct_negatives": 19,
+      "pod": 1.0,
+      "far": 0.406,
+      "p_surfable_given_yes": 0.594,
+      "p_surfable_given_no": 0.0,
+      "base_rate": 0.466,
+      "p_surfable_given_yes_ci95": [
+       0.443,
+       0.716
+      ]
+     },
+     "robustness": {
+      "period 7 s": {
+       "n": 88,
+       "hits": 54,
+       "false_alarms": 18,
+       "pod": 0.982,
+       "far": 0.25,
+       "p_surfable_given_yes": 0.75
+      },
+      "period 9 s": {
+       "n": 88,
+       "hits": 31,
+       "false_alarms": 21,
+       "pod": 0.939,
+       "far": 0.404,
+       "p_surfable_given_yes": 0.596
+      },
+      "wind 20": {
+       "n": 88,
+       "hits": 39,
+       "false_alarms": 27,
+       "pod": 0.975,
+       "far": 0.409,
+       "p_surfable_given_yes": 0.591
+      },
+      "wind 30": {
+       "n": 88,
+       "hits": 42,
+       "false_alarms": 28,
+       "pod": 1.0,
+       "far": 0.4,
+       "p_surfable_given_yes": 0.6
+      },
+      "height 0.8\u20133.0": {
+       "n": 88,
+       "hits": 51,
+       "false_alarms": 23,
+       "pod": 1.0,
+       "far": 0.311,
+       "p_surfable_given_yes": 0.689
+      }
+     }
+    },
+    "4": {
      "n": 87,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.295,
-     "bias_swell": -0.114,
-     "rmse_swell": 0.398,
-     "mae_period": 0.83,
-     "spearman_swell": 0.88,
+     "mae_swell": 0.276,
+     "bias_swell": -0.104,
+     "rmse_swell": 0.368,
+     "mae_period": 0.84,
+     "spearman_swell": 0.876,
      "mae_swell_ci95": [
-      0.218,
-      0.391
+      0.213,
+      0.342
      ],
      "bias_swell_ci95": [
-      -0.238,
-      0.002
+      -0.205,
+      -0.01
      ],
      "binary": {
       "n": 87,
-      "hits": 40,
+      "hits": 41,
       "misses": 0,
-      "false_alarms": 28,
-      "correct_negatives": 19,
+      "false_alarms": 25,
+      "correct_negatives": 21,
       "pod": 1.0,
-      "far": 0.412,
-      "p_surfable_given_yes": 0.588,
+      "far": 0.379,
+      "p_surfable_given_yes": 0.621,
       "p_surfable_given_no": 0.0,
-      "base_rate": 0.46,
+      "base_rate": 0.471,
       "p_surfable_given_yes_ci95": [
-       0.435,
-       0.708
+       0.491,
+       0.726
       ]
      },
      "robustness": {
       "period 7 s": {
        "n": 87,
-       "hits": 53,
-       "false_alarms": 18,
-       "pod": 0.981,
-       "far": 0.254,
-       "p_surfable_given_yes": 0.746
+       "hits": 54,
+       "false_alarms": 19,
+       "pod": 1.0,
+       "far": 0.26,
+       "p_surfable_given_yes": 0.74
       },
       "period 9 s": {
        "n": 87,
-       "hits": 30,
-       "false_alarms": 21,
-       "pod": 0.938,
-       "far": 0.412,
-       "p_surfable_given_yes": 0.588
+       "hits": 31,
+       "false_alarms": 18,
+       "pod": 0.939,
+       "far": 0.367,
+       "p_surfable_given_yes": 0.633
       },
       "wind 20": {
        "n": 87,
-       "hits": 38,
-       "false_alarms": 27,
-       "pod": 0.974,
-       "far": 0.415,
-       "p_surfable_given_yes": 0.585
+       "hits": 36,
+       "false_alarms": 23,
+       "pod": 0.9,
+       "far": 0.39,
+       "p_surfable_given_yes": 0.61
       },
       "wind 30": {
        "n": 87,
-       "hits": 41,
-       "false_alarms": 28,
+       "hits": 42,
+       "false_alarms": 24,
        "pod": 1.0,
-       "far": 0.406,
-       "p_surfable_given_yes": 0.594
+       "far": 0.364,
+       "p_surfable_given_yes": 0.636
       },
       "height 0.8\u20133.0": {
        "n": 87,
-       "hits": 50,
-       "false_alarms": 23,
+       "hits": 52,
+       "false_alarms": 18,
        "pod": 1.0,
-       "far": 0.315,
-       "p_surfable_given_yes": 0.685
+       "far": 0.257,
+       "p_surfable_given_yes": 0.743
       }
      }
     },
-    "4": {
+    "5": {
      "n": 86,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.279,
-     "bias_swell": -0.104,
-     "rmse_swell": 0.37,
-     "mae_period": 0.83,
-     "spearman_swell": 0.874,
+     "mae_swell": 0.346,
+     "bias_swell": -0.154,
+     "rmse_swell": 0.493,
+     "mae_period": 0.78,
+     "spearman_swell": 0.85,
      "mae_swell_ci95": [
-      0.217,
-      0.347
+      0.255,
+      0.456
      ],
      "bias_swell_ci95": [
-      -0.207,
-      -0.01
+      -0.29,
+      -0.032
      ],
      "binary": {
       "n": 86,
-      "hits": 40,
-      "misses": 0,
-      "false_alarms": 25,
-      "correct_negatives": 21,
-      "pod": 1.0,
-      "far": 0.385,
-      "p_surfable_given_yes": 0.615,
-      "p_surfable_given_no": 0.0,
-      "base_rate": 0.465,
+      "hits": 38,
+      "misses": 1,
+      "false_alarms": 27,
+      "correct_negatives": 20,
+      "pod": 0.974,
+      "far": 0.415,
+      "p_surfable_given_yes": 0.585,
+      "p_surfable_given_no": 0.048,
+      "base_rate": 0.453,
       "p_surfable_given_yes_ci95": [
-       0.477,
-       0.72
+       0.4,
+       0.738
       ]
      },
      "robustness": {
       "period 7 s": {
        "n": 86,
        "hits": 53,
-       "false_alarms": 19,
+       "false_alarms": 20,
        "pod": 1.0,
-       "far": 0.264,
-       "p_surfable_given_yes": 0.736
+       "far": 0.274,
+       "p_surfable_given_yes": 0.726
       },
       "period 9 s": {
        "n": 86,
        "hits": 30,
-       "false_alarms": 18,
-       "pod": 0.938,
-       "far": 0.375,
-       "p_surfable_given_yes": 0.625
-      },
-      "wind 20": {
-       "n": 86,
-       "hits": 35,
-       "false_alarms": 23,
-       "pod": 0.897,
-       "far": 0.397,
-       "p_surfable_given_yes": 0.603
-      },
-      "wind 30": {
-       "n": 86,
-       "hits": 41,
-       "false_alarms": 24,
-       "pod": 1.0,
-       "far": 0.369,
-       "p_surfable_given_yes": 0.631
-      },
-      "height 0.8\u20133.0": {
-       "n": 86,
-       "hits": 51,
-       "false_alarms": 18,
-       "pod": 1.0,
-       "far": 0.261,
-       "p_surfable_given_yes": 0.739
-      }
-     }
-    },
-    "5": {
-     "n": 85,
-     "weeks": 14,
-     "descriptive": false,
-     "readable": true,
-     "self_verification": false,
-     "mae_swell": 0.348,
-     "bias_swell": -0.155,
-     "rmse_swell": 0.496,
-     "mae_period": 0.78,
-     "spearman_swell": 0.849,
-     "mae_swell_ci95": [
-      0.257,
-      0.456
-     ],
-     "bias_swell_ci95": [
-      -0.294,
-      -0.032
-     ],
-     "binary": {
-      "n": 85,
-      "hits": 37,
-      "misses": 1,
-      "false_alarms": 27,
-      "correct_negatives": 20,
-      "pod": 0.974,
-      "far": 0.422,
-      "p_surfable_given_yes": 0.578,
-      "p_surfable_given_no": 0.048,
-      "base_rate": 0.447,
-      "p_surfable_given_yes_ci95": [
-       0.383,
-       0.737
-      ]
-     },
-     "robustness": {
-      "period 7 s": {
-       "n": 85,
-       "hits": 52,
-       "false_alarms": 20,
-       "pod": 1.0,
-       "far": 0.278,
-       "p_surfable_given_yes": 0.722
-      },
-      "period 9 s": {
-       "n": 85,
-       "hits": 29,
        "false_alarms": 19,
-       "pod": 0.935,
-       "far": 0.396,
-       "p_surfable_given_yes": 0.604
+       "pod": 0.938,
+       "far": 0.388,
+       "p_surfable_given_yes": 0.612
       },
       "wind 20": {
-       "n": 85,
-       "hits": 37,
-       "false_alarms": 26,
-       "pod": 0.974,
-       "far": 0.413,
-       "p_surfable_given_yes": 0.587
-      },
-      "wind 30": {
-       "n": 85,
+       "n": 86,
        "hits": 38,
        "false_alarms": 26,
        "pod": 0.974,
        "far": 0.406,
        "p_surfable_given_yes": 0.594
       },
+      "wind 30": {
+       "n": 86,
+       "hits": 39,
+       "false_alarms": 26,
+       "pod": 0.975,
+       "far": 0.4,
+       "p_surfable_given_yes": 0.6
+      },
       "height 0.8\u20133.0": {
-       "n": 85,
-       "hits": 48,
+       "n": 86,
+       "hits": 49,
        "false_alarms": 24,
        "pod": 0.98,
-       "far": 0.333,
-       "p_surfable_given_yes": 0.667
+       "far": 0.329,
+       "p_surfable_given_yes": 0.671
       }
      }
     },
     "6": {
-     "n": 84,
+     "n": 85,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": false,
-     "mae_swell": 0.365,
+     "mae_swell": 0.361,
      "bias_swell": -0.054,
-     "rmse_swell": 0.487,
-     "mae_period": 0.94,
-     "spearman_swell": 0.73,
+     "rmse_swell": 0.484,
+     "mae_period": 0.93,
+     "spearman_swell": 0.734,
      "mae_swell_ci95": [
-      0.296,
-      0.445
+      0.29,
+      0.442
      ],
      "bias_swell_ci95": [
       -0.168,
-      0.062
+      0.061
      ],
      "binary": {
-      "n": 84,
-      "hits": 39,
+      "n": 85,
+      "hits": 40,
       "misses": 0,
       "false_alarms": 20,
       "correct_negatives": 25,
       "pod": 1.0,
-      "far": 0.339,
-      "p_surfable_given_yes": 0.661,
+      "far": 0.333,
+      "p_surfable_given_yes": 0.667,
       "p_surfable_given_no": 0.0,
-      "base_rate": 0.464,
+      "base_rate": 0.471,
       "p_surfable_given_yes_ci95": [
-       0.5,
-       0.787
+       0.51,
+       0.789
       ]
      },
      "robustness": {
       "period 7 s": {
-       "n": 84,
-       "hits": 50,
+       "n": 85,
+       "hits": 51,
        "false_alarms": 19,
        "pod": 0.962,
-       "far": 0.275,
-       "p_surfable_given_yes": 0.725
+       "far": 0.271,
+       "p_surfable_given_yes": 0.729
       },
       "period 9 s": {
-       "n": 84,
-       "hits": 27,
+       "n": 85,
+       "hits": 28,
        "false_alarms": 20,
-       "pod": 0.871,
-       "far": 0.426,
-       "p_surfable_given_yes": 0.574
+       "pod": 0.875,
+       "far": 0.417,
+       "p_surfable_given_yes": 0.583
       },
       "wind 20": {
-       "n": 84,
-       "hits": 38,
+       "n": 85,
+       "hits": 39,
        "false_alarms": 20,
        "pod": 1.0,
-       "far": 0.345,
-       "p_surfable_given_yes": 0.655
+       "far": 0.339,
+       "p_surfable_given_yes": 0.661
       },
       "wind 30": {
-       "n": 84,
-       "hits": 40,
+       "n": 85,
+       "hits": 41,
        "false_alarms": 19,
        "pod": 1.0,
-       "far": 0.322,
-       "p_surfable_given_yes": 0.678
+       "far": 0.317,
+       "p_surfable_given_yes": 0.683
       },
       "height 0.8\u20133.0": {
-       "n": 84,
-       "hits": 48,
+       "n": 85,
+       "hits": 49,
        "false_alarms": 18,
        "pod": 0.98,
-       "far": 0.273,
-       "p_surfable_given_yes": 0.727
+       "far": 0.269,
+       "p_surfable_given_yes": 0.731
       }
      }
     }
    },
    "meteofrance_wave": {
     "0": {
+     "n": 90,
+     "weeks": 14,
+     "descriptive": false,
+     "readable": true,
+     "self_verification": true,
+     "mae_swell": 0.109,
+     "bias_swell": -0.085,
+     "rmse_swell": 0.15,
+     "mae_period": 0.23,
+     "spearman_swell": 0.981,
+     "mae_swell_ci95": [
+      0.089,
+      0.129
+     ],
+     "bias_swell_ci95": [
+      -0.105,
+      -0.063
+     ],
+     "binary": {
+      "n": 90,
+      "hits": 40,
+      "misses": 2,
+      "false_alarms": 6,
+      "correct_negatives": 42,
+      "pod": 0.952,
+      "far": 0.13,
+      "p_surfable_given_yes": 0.87,
+      "p_surfable_given_no": 0.045,
+      "base_rate": 0.467,
+      "p_surfable_given_yes_ci95": [
+       0.75,
+       0.955
+      ]
+     },
+     "robustness": {
+      "period 7 s": {
+       "n": 90,
+       "hits": 50,
+       "false_alarms": 7,
+       "pod": 0.909,
+       "far": 0.123,
+       "p_surfable_given_yes": 0.877
+      },
+      "period 9 s": {
+       "n": 90,
+       "hits": 28,
+       "false_alarms": 5,
+       "pod": 0.848,
+       "far": 0.152,
+       "p_surfable_given_yes": 0.848
+      },
+      "wind 20": {
+       "n": 90,
+       "hits": 39,
+       "false_alarms": 6,
+       "pod": 0.951,
+       "far": 0.133,
+       "p_surfable_given_yes": 0.867
+      },
+      "wind 30": {
+       "n": 90,
+       "hits": 41,
+       "false_alarms": 6,
+       "pod": 0.953,
+       "far": 0.128,
+       "p_surfable_given_yes": 0.872
+      },
+      "height 0.8\u20133.0": {
+       "n": 90,
+       "hits": 50,
+       "false_alarms": 2,
+       "pod": 0.962,
+       "far": 0.038,
+       "p_surfable_given_yes": 0.962
+      }
+     }
+    },
+    "1": {
      "n": 89,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
-     "mae_swell": 0.11,
-     "bias_swell": -0.085,
-     "rmse_swell": 0.151,
-     "mae_period": 0.23,
-     "spearman_swell": 0.981,
-     "mae_swell_ci95": [
-      0.09,
-      0.131
-     ],
-     "bias_swell_ci95": [
-      -0.106,
-      -0.063
-     ],
-     "binary": {
-      "n": 89,
-      "hits": 39,
-      "misses": 2,
-      "false_alarms": 6,
-      "correct_negatives": 42,
-      "pod": 0.951,
-      "far": 0.133,
-      "p_surfable_given_yes": 0.867,
-      "p_surfable_given_no": 0.045,
-      "base_rate": 0.461,
-      "p_surfable_given_yes_ci95": [
-       0.744,
-       0.952
-      ]
-     },
-     "robustness": {
-      "period 7 s": {
-       "n": 89,
-       "hits": 49,
-       "false_alarms": 7,
-       "pod": 0.907,
-       "far": 0.125,
-       "p_surfable_given_yes": 0.875
-      },
-      "period 9 s": {
-       "n": 89,
-       "hits": 27,
-       "false_alarms": 5,
-       "pod": 0.844,
-       "far": 0.156,
-       "p_surfable_given_yes": 0.844
-      },
-      "wind 20": {
-       "n": 89,
-       "hits": 38,
-       "false_alarms": 6,
-       "pod": 0.95,
-       "far": 0.136,
-       "p_surfable_given_yes": 0.864
-      },
-      "wind 30": {
-       "n": 89,
-       "hits": 40,
-       "false_alarms": 6,
-       "pod": 0.952,
-       "far": 0.13,
-       "p_surfable_given_yes": 0.87
-      },
-      "height 0.8\u20133.0": {
-       "n": 89,
-       "hits": 49,
-       "false_alarms": 2,
-       "pod": 0.961,
-       "far": 0.039,
-       "p_surfable_given_yes": 0.961
-      }
-     }
-    },
-    "1": {
-     "n": 88,
-     "weeks": 14,
-     "descriptive": false,
-     "readable": true,
-     "self_verification": true,
-     "mae_swell": 0.163,
+     "mae_swell": 0.162,
      "bias_swell": -0.133,
-     "rmse_swell": 0.213,
+     "rmse_swell": 0.212,
      "mae_period": 0.35,
      "spearman_swell": 0.978,
      "mae_swell_ci95": [
       0.132,
-      0.189
+      0.188
      ],
      "bias_swell_ci95": [
       -0.158,
-      -0.107
+      -0.108
      ],
      "binary": {
-      "n": 88,
-      "hits": 33,
+      "n": 89,
+      "hits": 34,
       "misses": 5,
       "false_alarms": 7,
       "correct_negatives": 43,
-      "pod": 0.868,
-      "far": 0.175,
-      "p_surfable_given_yes": 0.825,
+      "pod": 0.872,
+      "far": 0.171,
+      "p_surfable_given_yes": 0.829,
       "p_surfable_given_no": 0.104,
-      "base_rate": 0.432,
+      "base_rate": 0.438,
       "p_surfable_given_yes_ci95": [
-       0.625,
-       0.941
+       0.64,
+       0.944
       ]
      },
      "robustness": {
       "period 7 s": {
-       "n": 88,
-       "hits": 47,
+       "n": 89,
+       "hits": 48,
        "false_alarms": 7,
-       "pod": 0.922,
-       "far": 0.13,
-       "p_surfable_given_yes": 0.87
+       "pod": 0.923,
+       "far": 0.127,
+       "p_surfable_given_yes": 0.873
       },
       "period 9 s": {
-       "n": 88,
-       "hits": 28,
+       "n": 89,
+       "hits": 29,
        "false_alarms": 5,
-       "pod": 0.903,
-       "far": 0.152,
-       "p_surfable_given_yes": 0.848
+       "pod": 0.906,
+       "far": 0.147,
+       "p_surfable_given_yes": 0.853
       },
       "wind 20": {
-       "n": 88,
-       "hits": 32,
+       "n": 89,
+       "hits": 33,
        "false_alarms": 7,
-       "pod": 0.865,
-       "far": 0.179,
-       "p_surfable_given_yes": 0.821
+       "pod": 0.868,
+       "far": 0.175,
+       "p_surfable_given_yes": 0.825
       },
       "wind 30": {
-       "n": 88,
-       "hits": 34,
+       "n": 89,
+       "hits": 35,
        "false_alarms": 7,
-       "pod": 0.872,
-       "far": 0.171,
-       "p_surfable_given_yes": 0.829
+       "pod": 0.875,
+       "far": 0.167,
+       "p_surfable_given_yes": 0.833
       },
       "height 0.8\u20133.0": {
-       "n": 88,
-       "hits": 45,
+       "n": 89,
+       "hits": 46,
        "false_alarms": 4,
-       "pod": 0.918,
-       "far": 0.082,
-       "p_surfable_given_yes": 0.918
+       "pod": 0.92,
+       "far": 0.08,
+       "p_surfable_given_yes": 0.92
       }
      }
     },
@@ -5517,314 +5518,314 @@
      }
     },
     "3": {
-     "n": 87,
+     "n": 88,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
      "mae_swell": 0.236,
-     "bias_swell": -0.179,
-     "rmse_swell": 0.3,
-     "mae_period": 0.56,
-     "spearman_swell": 0.95,
+     "bias_swell": -0.18,
+     "rmse_swell": 0.299,
+     "mae_period": 0.55,
+     "spearman_swell": 0.951,
      "mae_swell_ci95": [
       0.193,
       0.283
      ],
      "bias_swell_ci95": [
       -0.231,
-      -0.126
+      -0.127
      ],
      "binary": {
-      "n": 87,
-      "hits": 34,
+      "n": 88,
+      "hits": 35,
       "misses": 6,
       "false_alarms": 11,
       "correct_negatives": 36,
-      "pod": 0.85,
-      "far": 0.244,
-      "p_surfable_given_yes": 0.756,
+      "pod": 0.854,
+      "far": 0.239,
+      "p_surfable_given_yes": 0.761,
       "p_surfable_given_no": 0.143,
-      "base_rate": 0.46,
+      "base_rate": 0.466,
       "p_surfable_given_yes_ci95": [
-       0.6,
-       0.878
+       0.61,
+       0.881
+      ]
+     },
+     "robustness": {
+      "period 7 s": {
+       "n": 88,
+       "hits": 47,
+       "false_alarms": 13,
+       "pod": 0.855,
+       "far": 0.217,
+       "p_surfable_given_yes": 0.783
+      },
+      "period 9 s": {
+       "n": 88,
+       "hits": 28,
+       "false_alarms": 8,
+       "pod": 0.848,
+       "far": 0.222,
+       "p_surfable_given_yes": 0.778
+      },
+      "wind 20": {
+       "n": 88,
+       "hits": 33,
+       "false_alarms": 11,
+       "pod": 0.825,
+       "far": 0.25,
+       "p_surfable_given_yes": 0.75
+      },
+      "wind 30": {
+       "n": 88,
+       "hits": 36,
+       "false_alarms": 11,
+       "pod": 0.857,
+       "far": 0.234,
+       "p_surfable_given_yes": 0.766
+      },
+      "height 0.8\u20133.0": {
+       "n": 88,
+       "hits": 44,
+       "false_alarms": 5,
+       "pod": 0.863,
+       "far": 0.102,
+       "p_surfable_given_yes": 0.898
+      }
+     }
+    },
+    "4": {
+     "n": 87,
+     "weeks": 14,
+     "descriptive": false,
+     "readable": true,
+     "self_verification": true,
+     "mae_swell": 0.278,
+     "bias_swell": -0.228,
+     "rmse_swell": 0.353,
+     "mae_period": 0.55,
+     "spearman_swell": 0.931,
+     "mae_swell_ci95": [
+      0.232,
+      0.325
+     ],
+     "bias_swell_ci95": [
+      -0.289,
+      -0.172
+     ],
+     "binary": {
+      "n": 87,
+      "hits": 36,
+      "misses": 5,
+      "false_alarms": 14,
+      "correct_negatives": 32,
+      "pod": 0.878,
+      "far": 0.28,
+      "p_surfable_given_yes": 0.72,
+      "p_surfable_given_no": 0.135,
+      "base_rate": 0.471,
+      "p_surfable_given_yes_ci95": [
+       0.541,
+       0.872
       ]
      },
      "robustness": {
       "period 7 s": {
        "n": 87,
        "hits": 46,
-       "false_alarms": 13,
+       "false_alarms": 11,
        "pod": 0.852,
-       "far": 0.22,
-       "p_surfable_given_yes": 0.78
+       "far": 0.193,
+       "p_surfable_given_yes": 0.807
       },
       "period 9 s": {
        "n": 87,
        "hits": 27,
-       "false_alarms": 8,
-       "pod": 0.844,
-       "far": 0.229,
-       "p_surfable_given_yes": 0.771
+       "false_alarms": 6,
+       "pod": 0.818,
+       "far": 0.182,
+       "p_surfable_given_yes": 0.818
       },
       "wind 20": {
        "n": 87,
-       "hits": 32,
-       "false_alarms": 11,
-       "pod": 0.821,
-       "far": 0.256,
-       "p_surfable_given_yes": 0.744
+       "hits": 31,
+       "false_alarms": 12,
+       "pod": 0.775,
+       "far": 0.279,
+       "p_surfable_given_yes": 0.721
       },
       "wind 30": {
        "n": 87,
-       "hits": 35,
-       "false_alarms": 11,
-       "pod": 0.854,
-       "far": 0.239,
-       "p_surfable_given_yes": 0.761
+       "hits": 37,
+       "false_alarms": 13,
+       "pod": 0.881,
+       "far": 0.26,
+       "p_surfable_given_yes": 0.74
       },
       "height 0.8\u20133.0": {
        "n": 87,
-       "hits": 43,
-       "false_alarms": 5,
-       "pod": 0.86,
-       "far": 0.104,
-       "p_surfable_given_yes": 0.896
+       "hits": 45,
+       "false_alarms": 9,
+       "pod": 0.865,
+       "far": 0.167,
+       "p_surfable_given_yes": 0.833
       }
      }
     },
-    "4": {
+    "5": {
      "n": 86,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
-     "mae_swell": 0.279,
-     "bias_swell": -0.227,
-     "rmse_swell": 0.354,
-     "mae_period": 0.55,
-     "spearman_swell": 0.931,
+     "mae_swell": 0.322,
+     "bias_swell": -0.225,
+     "rmse_swell": 0.411,
+     "mae_period": 0.71,
+     "spearman_swell": 0.906,
      "mae_swell_ci95": [
-      0.231,
-      0.325
+      0.258,
+      0.395
      ],
      "bias_swell_ci95": [
-      -0.29,
-      -0.172
+      -0.31,
+      -0.155
      ],
      "binary": {
       "n": 86,
-      "hits": 35,
+      "hits": 34,
       "misses": 5,
-      "false_alarms": 14,
-      "correct_negatives": 32,
-      "pod": 0.875,
-      "far": 0.286,
-      "p_surfable_given_yes": 0.714,
-      "p_surfable_given_no": 0.135,
-      "base_rate": 0.465,
+      "false_alarms": 10,
+      "correct_negatives": 37,
+      "pod": 0.872,
+      "far": 0.227,
+      "p_surfable_given_yes": 0.773,
+      "p_surfable_given_no": 0.119,
+      "base_rate": 0.453,
       "p_surfable_given_yes_ci95": [
-       0.528,
-       0.87
+       0.576,
+       0.919
       ]
      },
      "robustness": {
       "period 7 s": {
        "n": 86,
-       "hits": 45,
-       "false_alarms": 11,
-       "pod": 0.849,
-       "far": 0.196,
-       "p_surfable_given_yes": 0.804
+       "hits": 43,
+       "false_alarms": 13,
+       "pod": 0.811,
+       "far": 0.232,
+       "p_surfable_given_yes": 0.768
       },
       "period 9 s": {
        "n": 86,
-       "hits": 26,
+       "hits": 27,
        "false_alarms": 6,
-       "pod": 0.812,
-       "far": 0.188,
-       "p_surfable_given_yes": 0.812
+       "pod": 0.844,
+       "far": 0.182,
+       "p_surfable_given_yes": 0.818
       },
       "wind 20": {
        "n": 86,
-       "hits": 30,
-       "false_alarms": 12,
-       "pod": 0.769,
-       "far": 0.286,
-       "p_surfable_given_yes": 0.714
+       "hits": 34,
+       "false_alarms": 10,
+       "pod": 0.872,
+       "far": 0.227,
+       "p_surfable_given_yes": 0.773
       },
       "wind 30": {
        "n": 86,
-       "hits": 36,
-       "false_alarms": 13,
-       "pod": 0.878,
-       "far": 0.265,
-       "p_surfable_given_yes": 0.735
+       "hits": 35,
+       "false_alarms": 9,
+       "pod": 0.875,
+       "far": 0.205,
+       "p_surfable_given_yes": 0.795
       },
       "height 0.8\u20133.0": {
        "n": 86,
-       "hits": 44,
-       "false_alarms": 9,
-       "pod": 0.863,
-       "far": 0.17,
-       "p_surfable_given_yes": 0.83
+       "hits": 46,
+       "false_alarms": 7,
+       "pod": 0.92,
+       "far": 0.132,
+       "p_surfable_given_yes": 0.868
       }
      }
     },
-    "5": {
+    "6": {
      "n": 85,
      "weeks": 14,
      "descriptive": false,
      "readable": true,
      "self_verification": true,
-     "mae_swell": 0.322,
-     "bias_swell": -0.224,
-     "rmse_swell": 0.412,
-     "mae_period": 0.72,
-     "spearman_swell": 0.906,
+     "mae_swell": 0.366,
+     "bias_swell": -0.285,
+     "rmse_swell": 0.508,
+     "mae_period": 0.76,
+     "spearman_swell": 0.875,
      "mae_swell_ci95": [
-      0.257,
-      0.396
+      0.285,
+      0.461
      ],
      "bias_swell_ci95": [
-      -0.31,
-      -0.15
+      -0.368,
+      -0.204
      ],
      "binary": {
       "n": 85,
-      "hits": 33,
-      "misses": 5,
-      "false_alarms": 10,
-      "correct_negatives": 37,
-      "pod": 0.868,
-      "far": 0.233,
-      "p_surfable_given_yes": 0.767,
-      "p_surfable_given_no": 0.119,
-      "base_rate": 0.447,
-      "p_surfable_given_yes_ci95": [
-       0.571,
-       0.912
-      ]
-     },
-     "robustness": {
-      "period 7 s": {
-       "n": 85,
-       "hits": 42,
-       "false_alarms": 13,
-       "pod": 0.808,
-       "far": 0.236,
-       "p_surfable_given_yes": 0.764
-      },
-      "period 9 s": {
-       "n": 85,
-       "hits": 26,
-       "false_alarms": 6,
-       "pod": 0.839,
-       "far": 0.188,
-       "p_surfable_given_yes": 0.812
-      },
-      "wind 20": {
-       "n": 85,
-       "hits": 33,
-       "false_alarms": 10,
-       "pod": 0.868,
-       "far": 0.233,
-       "p_surfable_given_yes": 0.767
-      },
-      "wind 30": {
-       "n": 85,
-       "hits": 34,
-       "false_alarms": 9,
-       "pod": 0.872,
-       "far": 0.209,
-       "p_surfable_given_yes": 0.791
-      },
-      "height 0.8\u20133.0": {
-       "n": 85,
-       "hits": 45,
-       "false_alarms": 7,
-       "pod": 0.918,
-       "far": 0.135,
-       "p_surfable_given_yes": 0.865
-      }
-     }
-    },
-    "6": {
-     "n": 84,
-     "weeks": 14,
-     "descriptive": false,
-     "readable": true,
-     "self_verification": true,
-     "mae_swell": 0.367,
-     "bias_swell": -0.285,
-     "rmse_swell": 0.51,
-     "mae_period": 0.76,
-     "spearman_swell": 0.874,
-     "mae_swell_ci95": [
-      0.285,
-      0.463
-     ],
-     "bias_swell_ci95": [
-      -0.369,
-      -0.203
-     ],
-     "binary": {
-      "n": 84,
-      "hits": 31,
+      "hits": 32,
       "misses": 8,
       "false_alarms": 11,
       "correct_negatives": 34,
-      "pod": 0.795,
-      "far": 0.262,
-      "p_surfable_given_yes": 0.738,
+      "pod": 0.8,
+      "far": 0.256,
+      "p_surfable_given_yes": 0.744,
       "p_surfable_given_no": 0.19,
-      "base_rate": 0.464,
+      "base_rate": 0.471,
       "p_surfable_given_yes_ci95": [
-       0.545,
-       0.868
+       0.55,
+       0.875
       ]
      },
      "robustness": {
       "period 7 s": {
-       "n": 84,
-       "hits": 44,
+       "n": 85,
+       "hits": 45,
        "false_alarms": 12,
-       "pod": 0.846,
-       "far": 0.214,
-       "p_surfable_given_yes": 0.786
+       "pod": 0.849,
+       "far": 0.211,
+       "p_surfable_given_yes": 0.789
       },
       "period 9 s": {
-       "n": 84,
-       "hits": 24,
+       "n": 85,
+       "hits": 25,
        "false_alarms": 10,
-       "pod": 0.774,
-       "far": 0.294,
-       "p_surfable_given_yes": 0.706
-      },
-      "wind 20": {
-       "n": 84,
-       "hits": 30,
-       "false_alarms": 12,
-       "pod": 0.789,
+       "pod": 0.781,
        "far": 0.286,
        "p_surfable_given_yes": 0.714
       },
+      "wind 20": {
+       "n": 85,
+       "hits": 31,
+       "false_alarms": 12,
+       "pod": 0.795,
+       "far": 0.279,
+       "p_surfable_given_yes": 0.721
+      },
       "wind 30": {
-       "n": 84,
-       "hits": 32,
+       "n": 85,
+       "hits": 33,
        "false_alarms": 10,
-       "pod": 0.8,
-       "far": 0.238,
-       "p_surfable_given_yes": 0.762
+       "pod": 0.805,
+       "far": 0.233,
+       "p_surfable_given_yes": 0.767
       },
       "height 0.8\u20133.0": {
-       "n": 84,
-       "hits": 41,
+       "n": 85,
+       "hits": 42,
        "false_alarms": 7,
-       "pod": 0.837,
-       "far": 0.146,
-       "p_surfable_given_yes": 0.854
+       "pod": 0.84,
+       "far": 0.143,
+       "p_surfable_given_yes": 0.857
       }
      }
     }
@@ -5834,17 +5835,17 @@
  "baselines": {
   "ericeira": {
    "0": {
-    "n": 89,
-    "brier": 0.1623,
-    "brier_climatology": 0.2706,
-    "bss_vs_climatology": 0.4,
-    "brier_persistence": 0.2584,
+    "n": 90,
+    "brier": 0.1605,
+    "brier_climatology": 0.2686,
+    "bss_vs_climatology": 0.402,
+    "brier_persistence": 0.2556,
     "bss_vs_persistence": 0.372,
     "reliability": [
      {
       "forecast_p": 0.0,
-      "n": 26,
-      "observed": 0.038
+      "n": 27,
+      "observed": 0.037
      },
      {
       "forecast_p": 0.3333333333333333,
@@ -5864,16 +5865,16 @@
     ]
    },
    "1": {
-    "n": 88,
-    "brier": 0.1515,
-    "brier_climatology": 0.267,
-    "bss_vs_climatology": 0.433,
-    "brier_persistence": 0.375,
-    "bss_vs_persistence": 0.596,
+    "n": 89,
+    "brier": 0.1498,
+    "brier_climatology": 0.2649,
+    "bss_vs_climatology": 0.435,
+    "brier_persistence": 0.382,
+    "bss_vs_persistence": 0.608,
     "reliability": [
      {
       "forecast_p": 0.0,
-      "n": 26,
+      "n": 27,
       "observed": 0.0
      },
      {
@@ -5896,8 +5897,8 @@
    "2": {
     "n": 88,
     "brier": 0.1755,
-    "brier_climatology": 0.267,
-    "bss_vs_climatology": 0.343,
+    "brier_climatology": 0.2673,
+    "bss_vs_climatology": 0.344,
     "brier_persistence": 0.3977,
     "bss_vs_persistence": 0.559,
     "reliability": [
@@ -5919,16 +5920,16 @@
     ]
    },
    "3": {
-    "n": 87,
-    "brier": 0.189,
-    "brier_climatology": 0.2756,
-    "bss_vs_climatology": 0.314,
-    "brier_persistence": 0.4483,
-    "bss_vs_persistence": 0.578,
+    "n": 88,
+    "brier": 0.1869,
+    "brier_climatology": 0.2735,
+    "bss_vs_climatology": 0.317,
+    "brier_persistence": 0.4545,
+    "bss_vs_persistence": 0.589,
     "reliability": [
      {
       "forecast_p": 0.0,
-      "n": 17,
+      "n": 18,
       "observed": 0.0
      },
      {
@@ -5949,12 +5950,12 @@
     ]
    },
    "4": {
-    "n": 86,
-    "brier": 0.2064,
-    "brier_climatology": 0.2782,
-    "bss_vs_climatology": 0.258,
-    "brier_persistence": 0.3953,
-    "bss_vs_persistence": 0.478,
+    "n": 87,
+    "brier": 0.2069,
+    "brier_climatology": 0.276,
+    "bss_vs_climatology": 0.25,
+    "brier_persistence": 0.4023,
+    "bss_vs_persistence": 0.486,
     "reliability": [
      {
       "forecast_p": 0.0,
@@ -5963,8 +5964,8 @@
      },
      {
       "forecast_p": 0.5,
-      "n": 23,
-      "observed": 0.217
+      "n": 24,
+      "observed": 0.208
      },
      {
       "forecast_p": 1.0,
@@ -5974,12 +5975,12 @@
     ]
    },
    "5": {
-    "n": 85,
-    "brier": 0.2265,
-    "brier_climatology": 0.2745,
-    "bss_vs_climatology": 0.175,
-    "brier_persistence": 0.4706,
-    "bss_vs_persistence": 0.519,
+    "n": 86,
+    "brier": 0.2267,
+    "brier_climatology": 0.2723,
+    "bss_vs_climatology": 0.167,
+    "brier_persistence": 0.4767,
+    "bss_vs_persistence": 0.524,
     "reliability": [
      {
       "forecast_p": 0.0,
@@ -5988,8 +5989,8 @@
      },
      {
       "forecast_p": 0.5,
-      "n": 29,
-      "observed": 0.31
+      "n": 30,
+      "observed": 0.3
      },
      {
       "forecast_p": 1.0,
@@ -5999,16 +6000,16 @@
     ]
    },
    "6": {
-    "n": 84,
-    "brier": 0.1875,
-    "brier_climatology": 0.2708,
-    "bss_vs_climatology": 0.308,
-    "brier_persistence": 0.4524,
-    "bss_vs_persistence": 0.586,
+    "n": 85,
+    "brier": 0.1853,
+    "brier_climatology": 0.2686,
+    "bss_vs_climatology": 0.31,
+    "brier_persistence": 0.4588,
+    "bss_vs_persistence": 0.596,
     "reliability": [
      {
       "forecast_p": 0.0,
-      "n": 18,
+      "n": 19,
       "observed": 0.0
      },
      {
@@ -6026,17 +6027,17 @@
   },
   "peniche": {
    "0": {
-    "n": 89,
-    "brier": 0.1573,
-    "brier_climatology": 0.267,
-    "bss_vs_climatology": 0.411,
-    "brier_persistence": 0.2809,
+    "n": 90,
+    "brier": 0.1556,
+    "brier_climatology": 0.265,
+    "bss_vs_climatology": 0.413,
+    "brier_persistence": 0.2778,
     "bss_vs_persistence": 0.44,
     "reliability": [
      {
       "forecast_p": 0.0,
-      "n": 28,
-      "observed": 0.036
+      "n": 29,
+      "observed": 0.034
      },
      {
       "forecast_p": 0.3333333333333333,
@@ -6056,16 +6057,16 @@
     ]
    },
    "1": {
-    "n": 88,
-    "brier": 0.154,
-    "brier_climatology": 0.2635,
-    "bss_vs_climatology": 0.415,
-    "brier_persistence": 0.375,
-    "bss_vs_persistence": 0.589,
+    "n": 89,
+    "brier": 0.1523,
+    "brier_climatology": 0.2615,
+    "bss_vs_climatology": 0.418,
+    "brier_persistence": 0.382,
+    "bss_vs_persistence": 0.601,
     "reliability": [
      {
       "forecast_p": 0.0,
-      "n": 27,
+      "n": 28,
       "observed": 0.0
      },
      {
@@ -6088,8 +6089,8 @@
    "2": {
     "n": 88,
     "brier": 0.1843,
-    "brier_climatology": 0.2635,
-    "bss_vs_climatology": 0.3,
+    "brier_climatology": 0.2638,
+    "bss_vs_climatology": 0.301,
     "brier_persistence": 0.375,
     "bss_vs_persistence": 0.508,
     "reliability": [
@@ -6116,12 +6117,12 @@
     ]
    },
    "3": {
-    "n": 87,
-    "brier": 0.1826,
-    "brier_climatology": 0.2717,
-    "bss_vs_climatology": 0.328,
-    "brier_persistence": 0.4253,
-    "bss_vs_persistence": 0.571,
+    "n": 88,
+    "brier": 0.1818,
+    "brier_climatology": 0.2697,
+    "bss_vs_climatology": 0.326,
+    "brier_persistence": 0.4318,
+    "bss_vs_persistence": 0.579,
     "reliability": [
      {
       "forecast_p": 0.0,
@@ -6130,7 +6131,7 @@
      },
      {
       "forecast_p": 0.3333333333333333,
-      "n": 8,
+      "n": 9,
       "observed": 0.0
      },
      {
@@ -6146,12 +6147,12 @@
     ]
    },
    "4": {
-    "n": 86,
-    "brier": 0.1802,
-    "brier_climatology": 0.2742,
-    "bss_vs_climatology": 0.343,
-    "brier_persistence": 0.3953,
-    "bss_vs_persistence": 0.544,
+    "n": 87,
+    "brier": 0.181,
+    "brier_climatology": 0.2721,
+    "bss_vs_climatology": 0.335,
+    "brier_persistence": 0.4023,
+    "bss_vs_persistence": 0.55,
     "reliability": [
      {
       "forecast_p": 0.0,
@@ -6160,8 +6161,8 @@
      },
      {
       "forecast_p": 0.5,
-      "n": 26,
-      "observed": 0.192
+      "n": 27,
+      "observed": 0.185
      },
      {
       "forecast_p": 1.0,
@@ -6171,12 +6172,12 @@
     ]
    },
    "5": {
-    "n": 85,
-    "brier": 0.2147,
-    "brier_climatology": 0.2707,
-    "bss_vs_climatology": 0.207,
-    "brier_persistence": 0.4706,
-    "bss_vs_persistence": 0.544,
+    "n": 86,
+    "brier": 0.2151,
+    "brier_climatology": 0.2686,
+    "bss_vs_climatology": 0.199,
+    "brier_persistence": 0.4767,
+    "bss_vs_persistence": 0.549,
     "reliability": [
      {
       "forecast_p": 0.0,
@@ -6185,8 +6186,8 @@
      },
      {
       "forecast_p": 0.5,
-      "n": 33,
-      "observed": 0.273
+      "n": 34,
+      "observed": 0.265
      },
      {
       "forecast_p": 1.0,
@@ -6196,12 +6197,12 @@
     ]
    },
    "6": {
-    "n": 84,
-    "brier": 0.1815,
-    "brier_climatology": 0.2732,
-    "bss_vs_climatology": 0.336,
-    "brier_persistence": 0.4643,
-    "bss_vs_persistence": 0.609,
+    "n": 85,
+    "brier": 0.1824,
+    "brier_climatology": 0.271,
+    "bss_vs_climatology": 0.327,
+    "brier_persistence": 0.4706,
+    "bss_vs_persistence": 0.613,
     "reliability": [
      {
       "forecast_p": 0.0,
@@ -6210,8 +6211,8 @@
      },
      {
       "forecast_p": 0.5,
-      "n": 33,
-      "observed": 0.242
+      "n": 34,
+      "observed": 0.235
      },
      {
       "forecast_p": 1.0,
@@ -6223,12 +6224,12 @@
   },
   "sagres": {
    "0": {
-    "n": 89,
-    "brier": 0.1311,
-    "brier_climatology": 0.2891,
-    "bss_vs_climatology": 0.547,
-    "brier_persistence": 0.2921,
-    "bss_vs_persistence": 0.551,
+    "n": 90,
+    "brier": 0.1309,
+    "brier_climatology": 0.2904,
+    "bss_vs_climatology": 0.549,
+    "brier_persistence": 0.2889,
+    "bss_vs_persistence": 0.547,
     "reliability": [
      {
       "forecast_p": 0.0,
@@ -6242,8 +6243,8 @@
      },
      {
       "forecast_p": 0.6666666666666666,
-      "n": 19,
-      "observed": 0.368
+      "n": 20,
+      "observed": 0.4
      },
      {
       "forecast_p": 1.0,
@@ -6253,12 +6254,12 @@
     ]
    },
    "1": {
-    "n": 88,
-    "brier": 0.173,
-    "brier_climatology": 0.2752,
-    "bss_vs_climatology": 0.371,
-    "brier_persistence": 0.375,
-    "bss_vs_persistence": 0.539,
+    "n": 89,
+    "brier": 0.1723,
+    "brier_climatology": 0.2769,
+    "bss_vs_climatology": 0.378,
+    "brier_persistence": 0.382,
+    "bss_vs_persistence": 0.549,
     "reliability": [
      {
       "forecast_p": 0.0,
@@ -6272,8 +6273,8 @@
      },
      {
       "forecast_p": 0.6666666666666666,
-      "n": 19,
-      "observed": 0.368
+      "n": 20,
+      "observed": 0.4
      },
      {
       "forecast_p": 1.0,
@@ -6285,8 +6286,8 @@
    "2": {
     "n": 88,
     "brier": 0.173,
-    "brier_climatology": 0.2862,
-    "bss_vs_climatology": 0.396,
+    "brier_climatology": 0.2846,
+    "bss_vs_climatology": 0.392,
     "brier_persistence": 0.375,
     "bss_vs_persistence": 0.539,
     "reliability": [
@@ -6313,11 +6314,11 @@
     ]
    },
    "3": {
-    "n": 87,
-    "brier": 0.1916,
-    "brier_climatology": 0.2887,
-    "bss_vs_climatology": 0.336,
-    "brier_persistence": 0.3448,
+    "n": 88,
+    "brier": 0.1894,
+    "brier_climatology": 0.29,
+    "bss_vs_climatology": 0.347,
+    "brier_persistence": 0.3409,
     "bss_vs_persistence": 0.444,
     "reliability": [
      {
@@ -6337,17 +6338,17 @@
      },
      {
       "forecast_p": 1.0,
-      "n": 41,
-      "observed": 0.756
+      "n": 42,
+      "observed": 0.762
      }
     ]
    },
    "4": {
-    "n": 86,
-    "brier": 0.2035,
-    "brier_climatology": 0.2913,
-    "bss_vs_climatology": 0.301,
-    "brier_persistence": 0.3605,
+    "n": 87,
+    "brier": 0.2011,
+    "brier_climatology": 0.2925,
+    "bss_vs_climatology": 0.312,
+    "brier_persistence": 0.3563,
     "bss_vs_persistence": 0.435,
     "reliability": [
      {
@@ -6362,17 +6363,17 @@
      },
      {
       "forecast_p": 1.0,
-      "n": 48,
-      "observed": 0.729
+      "n": 49,
+      "observed": 0.735
      }
     ]
    },
    "5": {
-    "n": 85,
-    "brier": 0.1794,
-    "brier_climatology": 0.2826,
-    "bss_vs_climatology": 0.365,
-    "brier_persistence": 0.4,
+    "n": 86,
+    "brier": 0.1773,
+    "brier_climatology": 0.2841,
+    "bss_vs_climatology": 0.376,
+    "brier_persistence": 0.3953,
     "bss_vs_persistence": 0.551,
     "reliability": [
      {
@@ -6387,17 +6388,17 @@
      },
      {
       "forecast_p": 1.0,
-      "n": 41,
-      "observed": 0.78
+      "n": 42,
+      "observed": 0.786
      }
     ]
    },
    "6": {
-    "n": 84,
-    "brier": 0.1696,
-    "brier_climatology": 0.2909,
-    "bss_vs_climatology": 0.417,
-    "brier_persistence": 0.5,
+    "n": 85,
+    "brier": 0.1676,
+    "brier_climatology": 0.2922,
+    "bss_vs_climatology": 0.426,
+    "brier_persistence": 0.4941,
     "bss_vs_persistence": 0.661,
     "reliability": [
      {
@@ -6412,8 +6413,8 @@
      },
      {
       "forecast_p": 1.0,
-      "n": 40,
-      "observed": 0.775
+      "n": 41,
+      "observed": 0.78
      }
     ]
    }
@@ -6423,40 +6424,40 @@
  "pooled": {
   "meteofrance_wave": {
    "0": {
-    "n": 267,
+    "n": 270,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
     "mae_swell": 0.11,
     "mae_swell_ci95": [
      0.092,
-     0.129
+     0.128
     ],
     "bias_swell": -0.062,
     "bias_swell_ci95": [
      -0.081,
      -0.045
     ],
-    "spearman_swell": 0.983,
+    "spearman_swell": 0.984,
     "spearman_swell_ci95": [
      0.967,
      0.989
     ],
-    "positive_error_share": 0.236,
+    "positive_error_share": 0.233,
     "positive_error_share_ci95": [
-     0.178,
-     0.294
+     0.174,
+     0.292
     ]
    },
    "1": {
-    "n": 264,
+    "n": 267,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.168,
+    "mae_swell": 0.167,
     "mae_swell_ci95": [
-     0.143,
-     0.192
+     0.142,
+     0.19
     ],
     "bias_swell": -0.102,
     "bias_swell_ci95": [
@@ -6465,13 +6466,13 @@
     ],
     "spearman_swell": 0.973,
     "spearman_swell_ci95": [
-     0.947,
-     0.982
+     0.948,
+     0.983
     ],
-    "positive_error_share": 0.258,
+    "positive_error_share": 0.255,
     "positive_error_share_ci95": [
-     0.195,
-     0.326
+     0.192,
+     0.321
     ]
    },
    "2": {
@@ -6501,161 +6502,161 @@
     ]
    },
    "3": {
+    "n": 264,
+    "weeks": 14,
+    "descriptive": false,
+    "readable": true,
+    "mae_swell": 0.234,
+    "mae_swell_ci95": [
+     0.195,
+     0.275
+    ],
+    "bias_swell": -0.158,
+    "bias_swell_ci95": [
+     -0.216,
+     -0.103
+    ],
+    "spearman_swell": 0.958,
+    "spearman_swell_ci95": [
+     0.935,
+     0.97
+    ],
+    "positive_error_share": 0.186,
+    "positive_error_share_ci95": [
+     0.111,
+     0.266
+    ]
+   },
+   "4": {
     "n": 261,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.233,
+    "mae_swell": 0.289,
     "mae_swell_ci95": [
-     0.194,
-     0.275
-    ],
-    "bias_swell": -0.157,
-    "bias_swell_ci95": [
-     -0.216,
-     -0.1
-    ],
-    "spearman_swell": 0.957,
-    "spearman_swell_ci95": [
-     0.934,
-     0.969
-    ],
-    "positive_error_share": 0.188,
-    "positive_error_share_ci95": [
-     0.114,
-     0.267
-    ]
-   },
-   "4": {
-    "n": 258,
-    "weeks": 14,
-    "descriptive": false,
-    "readable": true,
-    "mae_swell": 0.288,
-    "mae_swell_ci95": [
-     0.242,
+     0.243,
      0.344
     ],
-    "bias_swell": -0.219,
+    "bias_swell": -0.22,
     "bias_swell_ci95": [
-     -0.295,
+     -0.296,
      -0.152
     ],
     "spearman_swell": 0.922,
     "spearman_swell_ci95": [
      0.872,
-     0.946
+     0.947
     ],
-    "positive_error_share": 0.171,
+    "positive_error_share": 0.169,
     "positive_error_share_ci95": [
-     0.095,
-     0.253
+     0.092,
+     0.246
     ]
    },
    "5": {
-    "n": 255,
+    "n": 258,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.344,
+    "mae_swell": 0.345,
     "mae_swell_ci95": [
      0.276,
      0.422
     ],
-    "bias_swell": -0.231,
+    "bias_swell": -0.233,
     "bias_swell_ci95": [
-     -0.325,
-     -0.152
+     -0.328,
+     -0.157
     ],
     "spearman_swell": 0.892,
     "spearman_swell_ci95": [
      0.802,
-     0.92
+     0.921
     ],
-    "positive_error_share": 0.224,
+    "positive_error_share": 0.221,
     "positive_error_share_ci95": [
-     0.149,
-     0.302
+     0.148,
+     0.3
     ]
    },
    "6": {
-    "n": 252,
+    "n": 255,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.384,
+    "mae_swell": 0.383,
     "mae_swell_ci95": [
      0.306,
-     0.48
+     0.478
     ],
     "bias_swell": -0.28,
     "bias_swell_ci95": [
-     -0.362,
-     -0.195
+     -0.359,
+     -0.196
     ],
-    "spearman_swell": 0.889,
+    "spearman_swell": 0.89,
     "spearman_swell_ci95": [
      0.811,
-     0.914
+     0.915
     ],
-    "positive_error_share": 0.242,
+    "positive_error_share": 0.239,
     "positive_error_share_ci95": [
-     0.156,
-     0.338
+     0.152,
+     0.333
     ]
    }
   },
   "gwam": {
    "0": {
-    "n": 267,
+    "n": 270,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.275,
+    "mae_swell": 0.273,
     "mae_swell_ci95": [
-     0.229,
-     0.322
+     0.226,
+     0.32
     ],
     "bias_swell": 0.071,
     "bias_swell_ci95": [
      -0.005,
      0.148
     ],
-    "spearman_swell": 0.916,
+    "spearman_swell": 0.917,
     "spearman_swell_ci95": [
-     0.861,
-     0.947
+     0.863,
+     0.948
     ],
-    "positive_error_share": 0.64,
+    "positive_error_share": 0.641,
     "positive_error_share_ci95": [
-     0.527,
+     0.529,
      0.752
     ]
    },
    "1": {
-    "n": 264,
+    "n": 267,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.28,
+    "mae_swell": 0.277,
     "mae_swell_ci95": [
-     0.227,
+     0.224,
      0.337
     ],
-    "bias_swell": -0.009,
+    "bias_swell": -0.008,
     "bias_swell_ci95": [
-     -0.118,
+     -0.116,
      0.094
     ],
-    "spearman_swell": 0.909,
+    "spearman_swell": 0.911,
     "spearman_swell_ci95": [
-     0.833,
+     0.837,
      0.947
     ],
-    "positive_error_share": 0.557,
+    "positive_error_share": 0.562,
     "positive_error_share_ci95": [
-     0.398,
-     0.693
+     0.408,
+     0.696
     ]
    },
    "2": {
@@ -6685,161 +6686,161 @@
     ]
    },
    "3": {
-    "n": 261,
+    "n": 264,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.267,
+    "mae_swell": 0.265,
     "mae_swell_ci95": [
-     0.224,
-     0.329
+     0.221,
+     0.326
     ],
-    "bias_swell": -0.067,
+    "bias_swell": -0.065,
     "bias_swell_ci95": [
-     -0.171,
-     0.025
+     -0.162,
+     0.026
     ],
-    "spearman_swell": 0.914,
+    "spearman_swell": 0.915,
     "spearman_swell_ci95": [
-     0.86,
-     0.942
+     0.862,
+     0.943
     ],
-    "positive_error_share": 0.46,
+    "positive_error_share": 0.466,
     "positive_error_share_ci95": [
-     0.322,
+     0.333,
      0.594
     ]
    },
    "4": {
-    "n": 258,
+    "n": 261,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.277,
+    "mae_swell": 0.275,
     "mae_swell_ci95": [
-     0.231,
-     0.326
+     0.228,
+     0.322
     ],
     "bias_swell": -0.094,
     "bias_swell_ci95": [
      -0.185,
      -0.01
     ],
-    "spearman_swell": 0.909,
+    "spearman_swell": 0.911,
     "spearman_swell_ci95": [
      0.845,
-     0.933
+     0.935
     ],
-    "positive_error_share": 0.43,
+    "positive_error_share": 0.429,
     "positive_error_share_ci95": [
-     0.294,
-     0.56
+     0.295,
+     0.557
     ]
    },
    "5": {
+    "n": 258,
+    "weeks": 14,
+    "descriptive": false,
+    "readable": true,
+    "mae_swell": 0.349,
+    "mae_swell_ci95": [
+     0.27,
+     0.445
+    ],
+    "bias_swell": -0.154,
+    "bias_swell_ci95": [
+     -0.291,
+     -0.034
+    ],
+    "spearman_swell": 0.856,
+    "spearman_swell_ci95": [
+     0.735,
+     0.905
+    ],
+    "positive_error_share": 0.45,
+    "positive_error_share_ci95": [
+     0.35,
+     0.549
+    ]
+   },
+   "6": {
     "n": 255,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.352,
+    "mae_swell": 0.388,
     "mae_swell_ci95": [
-     0.271,
-     0.454
+     0.308,
+     0.493
     ],
-    "bias_swell": -0.155,
-    "bias_swell_ci95": [
-     -0.293,
-     -0.033
-    ],
-    "spearman_swell": 0.854,
-    "spearman_swell_ci95": [
-     0.732,
-     0.903
-    ],
-    "positive_error_share": 0.451,
-    "positive_error_share_ci95": [
-     0.35,
-     0.552
-    ]
-   },
-   "6": {
-    "n": 252,
-    "weeks": 14,
-    "descriptive": false,
-    "readable": true,
-    "mae_swell": 0.391,
-    "mae_swell_ci95": [
-     0.311,
-     0.495
-    ],
-    "bias_swell": -0.04,
+    "bias_swell": -0.038,
     "bias_swell_ci95": [
      -0.14,
      0.068
     ],
-    "spearman_swell": 0.779,
+    "spearman_swell": 0.783,
     "spearman_swell_ci95": [
-     0.652,
-     0.842
+     0.661,
+     0.846
     ],
-    "positive_error_share": 0.524,
+    "positive_error_share": 0.525,
     "positive_error_share_ci95": [
-     0.429,
-     0.622
+     0.431,
+     0.623
     ]
    }
   },
   "ewam": {
    "0": {
+    "n": 270,
+    "weeks": 14,
+    "descriptive": false,
+    "readable": true,
+    "mae_swell": 0.321,
+    "mae_swell_ci95": [
+     0.263,
+     0.389
+    ],
+    "bias_swell": -0.067,
+    "bias_swell_ci95": [
+     -0.155,
+     0.013
+    ],
+    "spearman_swell": 0.857,
+    "spearman_swell_ci95": [
+     0.777,
+     0.897
+    ],
+    "positive_error_share": 0.463,
+    "positive_error_share_ci95": [
+     0.384,
+     0.54
+    ]
+   },
+   "1": {
     "n": 267,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.324,
+    "mae_swell": 0.33,
     "mae_swell_ci95": [
-     0.266,
-     0.392
+     0.262,
+     0.414
     ],
-    "bias_swell": -0.068,
+    "bias_swell": -0.129,
     "bias_swell_ci95": [
-     -0.158,
-     0.013
-    ],
-    "spearman_swell": 0.855,
-    "spearman_swell_ci95": [
-     0.773,
-     0.896
-    ],
-    "positive_error_share": 0.461,
-    "positive_error_share_ci95": [
-     0.381,
-     0.538
-    ]
-   },
-   "1": {
-    "n": 264,
-    "weeks": 14,
-    "descriptive": false,
-    "readable": true,
-    "mae_swell": 0.333,
-    "mae_swell_ci95": [
-     0.264,
-     0.417
-    ],
-    "bias_swell": -0.13,
-    "bias_swell_ci95": [
-     -0.254,
+     -0.249,
      -0.027
     ],
-    "spearman_swell": 0.855,
+    "spearman_swell": 0.857,
     "spearman_swell_ci95": [
-     0.771,
-     0.897
+     0.775,
+     0.899
     ],
     "positive_error_share": 0.39,
     "positive_error_share_ci95": [
-     0.285,
-     0.491
+     0.286,
+     0.489
     ]
    },
    "2": {
@@ -6869,26 +6870,26 @@
     ]
    },
    "3": {
-    "n": 258,
+    "n": 261,
     "weeks": 14,
     "descriptive": false,
     "readable": true,
-    "mae_swell": 0.433,
+    "mae_swell": 0.43,
     "mae_swell_ci95": [
-     0.329,
-     0.558
+     0.326,
+     0.553
     ],
-    "bias_swell": -0.343,
+    "bias_swell": -0.34,
     "bias_swell_ci95": [
-     -0.491,
-     -0.215
+     -0.482,
+     -0.213
     ],
-    "spearman_swell": 0.806,
+    "spearman_swell": 0.809,
     "spearman_swell_ci95": [
-     0.712,
-     0.857
+     0.716,
+     0.858
     ],
-    "positive_error_share": 0.248,
+    "positive_error_share": 0.249,
     "positive_error_share_ci95": [
      0.143,
      0.356
@@ -6917,36 +6918,36 @@
  "spread": {
   "0": {
    "members": 3,
-   "n": 267,
+   "n": 270,
    "weeks": 14,
    "descriptive": false,
    "readable": true,
-   "share_spread_le_0_3": 0.498,
+   "share_spread_le_0_3": 0.504,
    "share_spread_le_0_3_ci95": [
-    0.414,
-    0.59
+    0.423,
+    0.592
    ],
-   "share_spread_gt_0_5": 0.236,
+   "share_spread_gt_0_5": 0.233,
    "share_spread_gt_0_5_ci95": [
-    0.145,
-    0.33
+    0.144,
+    0.326
    ]
   },
   "1": {
    "members": 3,
-   "n": 264,
+   "n": 267,
    "weeks": 14,
    "descriptive": false,
    "readable": true,
-   "share_spread_le_0_3": 0.451,
+   "share_spread_le_0_3": 0.453,
    "share_spread_le_0_3_ci95": [
     0.385,
-    0.53
+    0.533
    ],
-   "share_spread_gt_0_5": 0.216,
+   "share_spread_gt_0_5": 0.213,
    "share_spread_gt_0_5_ci95": [
-    0.139,
-    0.298
+    0.137,
+    0.292
    ]
   },
   "2": {
@@ -6968,76 +6969,76 @@
   },
   "3": {
    "members": 3,
-   "n": 258,
+   "n": 261,
    "weeks": 14,
    "descriptive": false,
    "readable": true,
    "share_spread_le_0_3": 0.391,
    "share_spread_le_0_3_ci95": [
     0.301,
-    0.478
+    0.476
    ],
-   "share_spread_gt_0_5": 0.295,
+   "share_spread_gt_0_5": 0.291,
    "share_spread_gt_0_5_ci95": [
-    0.189,
-    0.42
+    0.186,
+    0.414
    ]
   },
   "4": {
    "members": 2,
-   "n": 258,
+   "n": 261,
    "weeks": 14,
    "descriptive": false,
    "readable": true,
    "share_spread_le_0_3": 0.655,
    "share_spread_le_0_3_ci95": [
-    0.563,
-    0.753
+    0.566,
+    0.751
    ],
-   "share_spread_gt_0_5": 0.112,
+   "share_spread_gt_0_5": 0.111,
    "share_spread_gt_0_5_ci95": [
     0.06,
-    0.165
+    0.163
    ]
   },
   "5": {
    "members": 2,
-   "n": 255,
+   "n": 258,
    "weeks": 14,
    "descriptive": false,
    "readable": true,
-   "share_spread_le_0_3": 0.557,
+   "share_spread_le_0_3": 0.554,
    "share_spread_le_0_3_ci95": [
-    0.454,
-    0.671
+    0.452,
+    0.667
    ],
-   "share_spread_gt_0_5": 0.161,
+   "share_spread_gt_0_5": 0.163,
    "share_spread_gt_0_5_ci95": [
-    0.075,
+    0.078,
     0.276
    ]
   },
   "6": {
    "members": 2,
-   "n": 252,
+   "n": 255,
    "weeks": 14,
    "descriptive": false,
    "readable": true,
-   "share_spread_le_0_3": 0.472,
+   "share_spread_le_0_3": 0.471,
    "share_spread_le_0_3_ci95": [
-    0.398,
+    0.397,
     0.557
    ],
-   "share_spread_gt_0_5": 0.258,
+   "share_spread_gt_0_5": 0.255,
    "share_spread_gt_0_5_ci95": [
-    0.169,
-    0.346
+    0.167,
+    0.341
    ]
   }
  },
  "quality": {
-  "issues": 90,
-  "expected_issues": 94,
+  "issues": 91,
+  "expected_issues": 95,
   "missing_issue_dates": [
    "2026-10-07",
    "2026-11-22",
@@ -7055,13 +7056,13 @@
    "ewam": 0
   },
   "disagreement_gt_1m": {
-   "share": 0.039,
-   "n": 1890
+   "share": 0.04,
+   "n": 1911
   },
   "analysis_days": {
-   "ericeira": 185,
-   "peniche": 185,
-   "sagres": 185
+   "ericeira": 186,
+   "peniche": 186,
+   "sagres": 186
   },
   "analysis_gaps": {
    "ericeira": [],
